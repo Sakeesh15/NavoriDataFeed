@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<items>
+  <!-- Generic Navori data feed (DEMO). Records 1-4 = promo slides; 5 = price-list/menu record (menu_* fields); 6-9 = single price rows; 10-13 = bundle price rows (9 and 13 are promotion placeholders). Every record carries the same fields so Datagrid columns stay consistent; unused fields are left empty. See README.md for the field reference. -->
+  <item>
+    <record_type>promo</record_type>
+    <id>REC01</id>
+    <sort_order>1</sort_order>
+    <active>true</active>
+    <category>Featured</category>
+    <title>Featured Product</title>
+    <subtitle>New this season</subtitle>
+    <headline>Featured Product - Now available in store</headline>
+    <headline_short>NEW ARRIVAL</headline_short>
+    <body>Introduce your hero product with a short, clear message.</body>
+    <price>$49.99</price>
+    <price_note>each</price_note>
+    <original_price>$59.99</original_price>
+    <badge>NEW</badge>
+    <cta>SHOP NOW</cta>
+    <image>https://placehold.co/600x400/png?text=Featured+Product</image>
+    <logo>https://placehold.co/300x120/png?text=Your+Logo</logo>
+    <background_color>#FFFFFF</background_color>
+    <accent_color>#0057B8</accent_color>
+    <website>www.yourbrand.com</website>
+    <footer_left>Offer valid while supplies last</footer_left>
+    <footer_center>$49.99 each</footer_center>
+    <footer_right>www.yourbrand.com</footer_right>
+    <disclaimer>Prices and offers are DEMO placeholder values.</disclaimer>
+    <language>EN</language>
+    <valid_from>2026-12-11</valid_from>
+    <valid_to>2027-12-31</valid_to>
+    <menu_title/>
+    <menu_subtitle/>
+    <menu_section1_label/>
+    <menu_section2_label/>
+    <menu_a1_name/>
+    <menu_a1_price/>
+    <menu_a1_desc/>
+    <menu_a2_name/>
+    <menu_a2_price/>
+    <menu_a2_desc/>
+    <menu_a3_name/>
+    <menu_a3_price/>
+    <menu_a3_desc/>
+    <menu_a4_name/>
+    <menu_a4_price/>
+    <menu_a4_desc/>
+    <menu_b1_name/>
+    <menu_b1_price/>
+    <menu_b1_desc/>
+    <menu_b2_name/>
+    <menu_b2_price/>
+    <menu_b2_desc/>
+    <menu_b3_name/>
+    <menu_b3_price/>
+    <menu_b3_desc/>
+    <menu_b4_name/>
+    <menu_b4_price/>
+    <menu_b4_desc/>
+    <menu_note/>
+  </item>
+  <item>
+    <record_type>promo</record_type>
+    <id>REC02</id>
+    <sort_order>2</sort_order>
+    <active>true</active>
+    <category>Sale</category>
+    <title>Seasonal Sale</title>
+    <subtitle>Limited time only</subtitle>
+    <headline>Seasonal Sale - Save up to 30%</headline>
+    <headline_short>SAVE UP TO 30%</headline_short>
+    <body>Select items are on sale for a limited time.</body>
+    <price>30% OFF</price>
+    <price_note>select items</price_note>
+    <original_price/>
+    <badge>SALE</badge>
+    <cta>SEE THE DEALS</cta>
+    <image>https://placehold.co/600x400/png?text=Seasonal+Sale</image>
+    <logo>https://placehold.co/300x120/png?text=Your+Logo</logo>
+    <background_color>#FFFFFF</background_color>
+    <accent_color>#0057B8</accent_color>
+    <website>www.yourbrand.com</website>
+    <footer_left>Offer valid while supplies last</footer_left>
+    <footer_center>Up to 30% off</footer_center>
+    <footer_right>www.yourbrand.com</footer_right>
+    <disclaimer>Prices and offers are DEMO placeholder values.</disclaimer>
+    <language>EN</language>
+    <valid_from>2026-12-11</valid_from>
+    <valid_to>2027-12-31</valid_to>
+    <menu_title/>
+    <menu_subtitle/>
+    <menu_section1_label/>
+    <menu_section2_label/>
+    <menu_a1_name/>
+    <menu_a1_price/>
+    <menu_a1_desc/>
+    <menu_a2_name/>
+    <menu_a2_price/>
+    <menu_a2_desc/>
+    <menu_a3_name/>
+    <menu_a3_price/>
+    <menu_a3_desc/>
+    <menu_a4_name/>
+    <menu_a4_price/>
+    <menu_a4_desc/>
+    <menu_b1_name/>
+    <menu_b1_price/>
+    <menu_b1_desc/>
+    <menu_b2_name/>
+    <menu_b2_price/>
+    <menu_b2_desc/>
+    <menu_b3_name/>
+    <menu_b3_price/>
+    <menu_b3_desc/>
+    <menu_b4_name/>
+    <menu_b4_price/>
+    <menu_b4_desc/>
+    <menu_note/>
+  </item>
+  <item>
+    <record_type>promo</record_type>
+    <id>REC03</id>
+    <sort_order>3</sort_order>
+    <active>true</active>
+    <category>Service</category>
+    <title>Member Rewards</title>
+    <subtitle>Join for free</subtitle>
+    <headline>Member Rewards - Earn points on every purchase</headline>
+    <headline_short>JOIN TODAY</headline_short>
+    <body>Sign up in store or online and start earning right away.</body>
+    <price>FREE</price>
+    <price_note>to join</price_note>
+    <original_price/>
+    <badge>REWARDS</badge>
+    <cta>ASK US HOW</cta>
+    <image>https://placehold.co/600x400/png?text=Member+Rewards</image>
+    <logo>https://placehold.co/300x120/png?text=Your+Logo</logo>
+    <background_color>#FFFFFF</background_color>
+    <accent_color>#0057B8</accent_color>
+    <website>www.yourbrand.com</website>
+    <footer_left>Offer valid while supplies last</footer_left>
+    <footer_center>Free to join</footer_center>
+    <footer_right>www.yourbrand.com</footer_right>
+    <disclaimer>Prices and offers are DEMO placeholder values.</disclaimer>
+    <language>EN</language>
+    <valid_from>2026-12-11</valid_from>
+    <valid_to>2027-12-31</valid_to>
+    <menu_title/>
+    <menu_subtitle/>
+    <menu_section1_label/>
+    <menu_section2_label/>
+    <menu_a1_name/>
+    <menu_a1_price/>
+    <menu_a1_desc/>
+    <menu_a2_name/>
+    <menu_a2_price/>
+    <menu_a2_desc/>
+    <menu_a3_name/>
+    <menu_a3_price/>
+    <menu_a3_desc/>
+    <menu_a4_name/>
+    <menu_a4_price/>
+    <menu_a4_desc/>
+    <menu_b1_name/>
+    <menu_b1_price/>
+    <menu_b1_desc/>
+    <menu_b2_name/>
+    <menu_b2_price/>
+    <menu_b2_desc/>
+    <menu_b3_name/>
+    <menu_b3_price/>
+    <menu_b3_desc/>
+    <menu_b4_name/>
+    <menu_b4_price/>
+    <menu_b4_desc/>
+    <menu_note/>
+  </item>
+  <item>
+    <record_type>promo</record_type>
+    <id>REC04</id>
+    <sort_order>4</sort_order>
+    <active>true</active>
+    <category>Announcement</category>
+    <title>Store Announcement</title>
+    <subtitle>We're here to help</subtitle>
+    <headline>Store Announcement - Extended holiday hours</headline>
+    <headline_short>EXTENDED HOURS</headline_short>
+    <body>Open 9 a.m. to 10 p.m. every day through the holidays.</body>
+    <price/>
+    <price_note/>
+    <original_price/>
+    <badge>INFO</badge>
+    <cta>VISIT US</cta>
+    <image>https://placehold.co/600x400/png?text=Announcement</image>
+    <logo>https://placehold.co/300x120/png?text=Your+Logo</logo>
+    <background_color>#FFFFFF</background_color>
+    <accent_color>#0057B8</accent_color>
+    <website>www.yourbrand.com</website>
+    <footer_left>Offer valid while supplies last</footer_left>
+    <footer_center>Open 9 a.m. - 10 p.m.</footer_center>
+    <footer_right>www.yourbrand.com</footer_right>
+    <disclaimer>Prices and offers are DEMO placeholder values.</disclaimer>
+    <language>EN</language>
+    <valid_from>2026-12-11</valid_from>
+    <valid_to>2027-12-31</valid_to>
+    <menu_title/>
+    <menu_subtitle/>
+    <menu_section1_label/>
+    <menu_section2_label/>
+    <menu_a1_name/>
+    <menu_a1_price/>
+    <menu_a1_desc/>
+    <menu_a2_name/>
+    <menu_a2_price/>
+    <menu_a2_desc/>
+    <menu_a3_name/>
+    <menu_a3_price/>
+    <menu_a3_desc/>
+    <menu_a4_name/>
+    <menu_a4_price/>
+    <menu_a4_desc/>
+    <menu_b1_name/>
+    <menu_b1_price/>
+    <menu_b1_desc/>
+    <menu_b2_name/>
+    <menu_b2_price/>
+    <menu_b2_desc/>
+    <menu_b3_name/>
+    <menu_b3_price/>
+    <menu_b3_desc/>
+    <menu_b4_name/>
+    <menu_b4_price/>
+    <menu_b4_desc/>
+    <menu_note/>
+  </item>
+  <item>
+    <record_type>menu</record_type>
+    <id>REC05</id>
+    <sort_order>5</sort_order>
+    <active>true</active>
+    <category>Price List</category>
+    <title>PRICE LIST</title>
+    <subtitle>Mix and match your favourites.</subtitle>
+    <headline>Price List - Singles and bundles</headline>
+    <headline_short/>
+    <body/>
+    <price/>
+    <price_note/>
+    <original_price/>
+    <badge/>
+    <cta/>
+    <image>https://placehold.co/1080x1920/png?text=Price+List</image>
+    <logo>https://placehold.co/300x120/png?text=Your+Logo</logo>
+    <background_color>#FFFFFF</background_color>
+    <accent_color>#0057B8</accent_color>
+    <website>www.yourbrand.com</website>
+    <footer_left>Offer valid while supplies last</footer_left>
+    <footer_center/>
+    <footer_right>www.yourbrand.com</footer_right>
+    <disclaimer>Prices and offers are DEMO placeholder values.</disclaimer>
+    <language>EN</language>
+    <valid_from>2026-12-11</valid_from>
+    <valid_to>2027-12-31</valid_to>
+    <menu_title>PRICE LIST</menu_title>
+    <menu_subtitle>Mix and match your favourites.</menu_subtitle>
+    <menu_section1_label>SINGLES</menu_section1_label>
+    <menu_section2_label>BUNDLES</menu_section2_label>
+    <menu_a1_name>PRODUCT A</menu_a1_name>
+    <menu_a1_price>$5.00</menu_a1_price>
+    <menu_a1_desc>our best seller</menu_a1_desc>
+    <menu_a2_name>PRODUCT B</menu_a2_name>
+    <menu_a2_price>$3.00</menu_a2_price>
+    <menu_a2_desc>everyday favourite</menu_a2_desc>
+    <menu_a3_name>ADD-ON</menu_a3_name>
+    <menu_a3_price>$1.00</menu_a3_price>
+    <menu_a3_desc>add to any item</menu_a3_desc>
+    <menu_a4_name>PRODUCT C</menu_a4_name>
+    <menu_a4_price>$2.00+</menu_a4_price>
+    <menu_a4_desc>multiple sizes</menu_a4_desc>
+    <menu_b1_name>PRODUCT A + ADD-ON</menu_b1_name>
+    <menu_b1_price>$6.00</menu_b1_price>
+    <menu_b1_desc>$5 item + $1 add-on</menu_b1_desc>
+    <menu_b2_name>PRODUCT B + ADD-ON</menu_b2_name>
+    <menu_b2_price>$4.00</menu_b2_price>
+    <menu_b2_desc>$3 item + $1 add-on</menu_b2_desc>
+    <menu_b3_name>PRODUCT A + B</menu_b3_name>
+    <menu_b3_price>$8.00</menu_b3_price>
+    <menu_b3_desc>two favourites, one visit</menu_b3_desc>
+    <menu_b4_name>PROMOTION</menu_b4_name>
+    <menu_b4_price>$0.00</menu_b4_price>
+    <menu_b4_desc>promotion placeholder</menu_b4_desc>
+    <menu_note>All prices are DEMO placeholder values.</menu_note>
+  </item>
+  <item>
+    <record_type>price_row</record_type>
+    <id>REC06</id>
+    <sort_order>6</sort_order>
+    <active>true</active>
+    <category>Single</category>
+    <title>PRODUCT A</title>
+    <subtitle>our best seller</subtitle>
+    <headline>PRICE ROW - PRODUCT A</headline>
+    <headline_short/>
+    <body/>
+    <price>$5.00</price>
+    <price_note/>
+    <original_price/>
+    <badge/>
+    <cta/>
+    <image>https://placehold.co/170x95/png?text=PRODUCT+A</image>
+    <logo>https://placehold.co/300x120/png?text=Your+Logo</logo>
+    <background_color>#FFFFFF</background_color>
+    <accent_color>#0057B8</accent_color>
+    <website>www.yourbrand.com</website>
+    <footer_left>Offer valid while supplies last</footer_left>
+    <footer_center/>
+    <footer_right>www.yourbrand.com</footer_right>
+    <disclaimer>Prices and offers are DEMO placeholder values.</disclaimer>
+    <language>EN</language>
+    <valid_from>2026-12-11</valid_from>
+    <valid_to>2027-12-31</valid_to>
+    <menu_title/>
+    <menu_subtitle/>
+    <menu_section1_label/>
+    <menu_section2_label/>
+    <menu_a1_name/>
+    <menu_a1_price/>
+    <menu_a1_desc/>
+    <menu_a2_name/>
+    <menu_a2_price/>
+    <menu_a2_desc/>
+    <menu_a3_name/>
+    <menu_a3_price/>
+    <menu_a3_desc/>
+    <menu_a4_name/>
+    <menu_a4_price/>
+    <menu_a4_desc/>
+    <menu_b1_name/>
+    <menu_b1_price/>
+    <menu_b1_desc/>
+    <menu_b2_name/>
+    <menu_b2_price/>
+    <menu_b2_desc/>
+    <menu_b3_name/>
+    <menu_b3_price/>
+    <menu_b3_desc/>
+    <menu_b4_name/>
+    <menu_b4_price/>
+    <menu_b4_desc/>
+    <menu_note/>
+  </item>
+  <item>
+    <record_type>price_row</record_type>
+    <id>REC07</id>
+    <sort_order>7</sort_order>
+    <active>true</active>
+    <category>Single</category>
+    <title>PRODUCT B</title>
+    <subtitle>everyday favourite</subtitle>
+    <headline>PRICE ROW - PRODUCT B</headline>
+    <headline_short/>
+    <body/>
+    <price>$3.00</price>
+    <price_note/>
+    <original_price/>
+    <badge/>
+    <cta/>
+    <image>https://placehold.co/170x95/png?text=PRODUCT+B</image>
+    <logo>https://placehold.co/300x120/png?text=Your+Logo</logo>
+    <background_color>#FFFFFF</background_color>
+    <accent_color>#0057B8</accent_color>
+    <website>www.yourbrand.com</website>
+    <footer_left>Offer valid while supplies last</footer_left>
+    <footer_center/>
+    <footer_right>www.yourbrand.com</footer_right>
+    <disclaimer>Prices and offers are DEMO placeholder values.</disclaimer>
+    <language>EN</language>
+    <valid_from>2026-12-11</valid_from>
+    <valid_to>2027-12-31</valid_to>
+    <menu_title/>
+    <menu_subtitle/>
+    <menu_section1_label/>
+    <menu_section2_label/>
+    <menu_a1_name/>
+    <menu_a1_price/>
+    <menu_a1_desc/>
+    <menu_a2_name/>
+    <menu_a2_price/>
+    <menu_a2_desc/>
+    <menu_a3_name/>
+    <menu_a3_price/>
+    <menu_a3_desc/>
+    <menu_a4_name/>
+    <menu_a4_price/>
+    <menu_a4_desc/>
+    <menu_b1_name/>
+    <menu_b1_price/>
+    <menu_b1_desc/>
+    <menu_b2_name/>
+    <menu_b2_price/>
+    <menu_b2_desc/>
+    <menu_b3_name/>
+    <menu_b3_price/>
+    <menu_b3_desc/>
+    <menu_b4_name/>
+    <menu_b4_price/>
+    <menu_b4_desc/>
+    <menu_note/>
+  </item>
+  <item>
+    <record_type>price_row</record_type>
+    <id>REC08</id>
+    <sort_order>8</sort_order>
+    <active>true</active>
+    <category>Single</category>
+    <title>ADD-ON</title>
+    <subtitle>add to any item</subtitle>
+    <headline>PRICE ROW - ADD-ON</headline>
+    <headline_short/>
+    <body/>
+    <price>$1.00</price>
+    <price_note/>
+    <original_price/>
+    <badge/>
+    <cta/>
+    <image>https://placehold.co/170x95/png?text=ADD-ON</image>
+    <logo>https://placehold.co/300x120/png?text=Your+Logo</logo>
+    <background_color>#FFFFFF</background_color>
+    <accent_color>#0057B8</accent_color>
+    <website>www.yourbrand.com</website>
+    <footer_left>Offer valid while supplies last</footer_left>
+    <footer_center/>
+    <footer_right>www.yourbrand.com</footer_right>
+    <disclaimer>Prices and offers are DEMO placeholder values.</disclaimer>
+    <language>EN</language>
+    <valid_from>2026-12-11</valid_from>
+    <valid_to>2027-12-31</valid_to>
+    <menu_title/>
+    <menu_subtitle/>
+    <menu_section1_label/>
+    <menu_section2_label/>
+    <menu_a1_name/>
+    <menu_a1_price/>
+    <menu_a1_desc/>
+    <menu_a2_name/>
+    <menu_a2_price/>
+    <menu_a2_desc/>
+    <menu_a3_name/>
+    <menu_a3_price/>
+    <menu_a3_desc/>
+    <menu_a4_name/>
+    <menu_a4_price/>
+    <menu_a4_desc/>
+    <menu_b1_name/>
+    <menu_b1_price/>
+    <menu_b1_desc/>
+    <menu_b2_name/>
+    <menu_b2_price/>
+    <menu_b2_desc/>
+    <menu_b3_name/>
+    <menu_b3_price/>
+    <menu_b3_desc/>
+    <menu_b4_name/>
+    <menu_b4_price/>
+    <menu_b4_desc/>
+    <menu_note/>
+  </item>
+  <item>
+    <record_type>price_row</record_type>
+    <id>REC09</id>
+    <sort_order>9</sort_order>
+    <active>true</active>
+    <category>Single</category>
+    <title>PRODUCT C</title>
+    <subtitle>multiple sizes</subtitle>
+    <headline>PRICE ROW - PRODUCT C</headline>
+    <headline_short/>
+    <body/>
+    <price>$2.00+</price>
+    <price_note/>
+    <original_price/>
+    <badge/>
+    <cta/>
+    <image>https://placehold.co/170x95/png?text=PRODUCT+C</image>
+    <logo>https://placehold.co/300x120/png?text=Your+Logo</logo>
+    <background_color>#FFFFFF</background_color>
+    <accent_color>#0057B8</accent_color>
+    <website>www.yourbrand.com</website>
+    <footer_left>Offer valid while supplies last</footer_left>
+    <footer_center/>
+    <footer_right>www.yourbrand.com</footer_right>
+    <disclaimer>Prices and offers are DEMO placeholder values.</disclaimer>
+    <language>EN</language>
+    <valid_from>2026-12-11</valid_from>
+    <valid_to>2027-12-31</valid_to>
+    <menu_title/>
+    <menu_subtitle/>
+    <menu_section1_label/>
+    <menu_section2_label/>
+    <menu_a1_name/>
+    <menu_a1_price/>
+    <menu_a1_desc/>
+    <menu_a2_name/>
+    <menu_a2_price/>
+    <menu_a2_desc/>
+    <menu_a3_name/>
+    <menu_a3_price/>
+    <menu_a3_desc/>
+    <menu_a4_name/>
+    <menu_a4_price/>
+    <menu_a4_desc/>
+    <menu_b1_name/>
+    <menu_b1_price/>
+    <menu_b1_desc/>
+    <menu_b2_name/>
+    <menu_b2_price/>
+    <menu_b2_desc/>
+    <menu_b3_name/>
+    <menu_b3_price/>
+    <menu_b3_desc/>
+    <menu_b4_name/>
+    <menu_b4_price/>
+    <menu_b4_desc/>
+    <menu_note/>
+  </item>
+  <item>
+    <record_type>price_row</record_type>
+    <id>REC10</id>
+    <sort_order>10</sort_order>
+    <active>true</active>
+    <category>Bundle</category>
+    <title>PRODUCT A + ADD-ON</title>
+    <subtitle>$5 item + $1 add-on</subtitle>
+    <headline>PRICE ROW - PRODUCT A + ADD-ON</headline>
+    <headline_short/>
+    <body/>
+    <price>$6.00</price>
+    <price_note/>
+    <original_price/>
+    <badge/>
+    <cta/>
+    <image>https://placehold.co/170x95/png?text=PRODUCT+A+%2B+ADD-ON</image>
+    <logo>https://placehold.co/300x120/png?text=Your+Logo</logo>
+    <background_color>#FFFFFF</background_color>
+    <accent_color>#0057B8</accent_color>
+    <website>www.yourbrand.com</website>
+    <footer_left>Offer valid while supplies last</footer_left>
+    <footer_center/>
+    <footer_right>www.yourbrand.com</footer_right>
+    <disclaimer>Prices and offers are DEMO placeholder values.</disclaimer>
+    <language>EN</language>
+    <valid_from>2026-12-11</valid_from>
+    <valid_to>2027-12-31</valid_to>
+    <menu_title/>
+    <menu_subtitle/>
+    <menu_section1_label/>
+    <menu_section2_label/>
+    <menu_a1_name/>
+    <menu_a1_price/>
+    <menu_a1_desc/>
+    <menu_a2_name/>
+    <menu_a2_price/>
+    <menu_a2_desc/>
+    <menu_a3_name/>
+    <menu_a3_price/>
+    <menu_a3_desc/>
+    <menu_a4_name/>
+    <menu_a4_price/>
+    <menu_a4_desc/>
+    <menu_b1_name/>
+    <menu_b1_price/>
+    <menu_b1_desc/>
+    <menu_b2_name/>
+    <menu_b2_price/>
+    <menu_b2_desc/>
+    <menu_b3_name/>
+    <menu_b3_price/>
+    <menu_b3_desc/>
+    <menu_b4_name/>
+    <menu_b4_price/>
+    <menu_b4_desc/>
+    <menu_note/>
+  </item>
+  <item>
+    <record_type>price_row</record_type>
+    <id>REC11</id>
+    <sort_order>11</sort_order>
+    <active>true</active>
+    <category>Bundle</category>
+    <title>PRODUCT B + ADD-ON</title>
+    <subtitle>$3 item + $1 add-on</subtitle>
+    <headline>PRICE ROW - PRODUCT B + ADD-ON</headline>
+    <headline_short/>
+    <body/>
+    <price>$4.00</price>
+    <price_note/>
+    <original_price/>
+    <badge/>
+    <cta/>
+    <image>https://placehold.co/170x95/png?text=PRODUCT+B+%2B+ADD-ON</image>
+    <logo>https://placehold.co/300x120/png?text=Your+Logo</logo>
+    <background_color>#FFFFFF</background_color>
+    <accent_color>#0057B8</accent_color>
+    <website>www.yourbrand.com</website>
+    <footer_left>Offer valid while supplies last</footer_left>
+    <footer_center/>
+    <footer_right>www.yourbrand.com</footer_right>
+    <disclaimer>Prices and offers are DEMO placeholder values.</disclaimer>
+    <language>EN</language>
+    <valid_from>2026-12-11</valid_from>
+    <valid_to>2027-12-31</valid_to>
+    <menu_title/>
+    <menu_subtitle/>
+    <menu_section1_label/>
+    <menu_section2_label/>
+    <menu_a1_name/>
+    <menu_a1_price/>
+    <menu_a1_desc/>
+    <menu_a2_name/>
+    <menu_a2_price/>
+    <menu_a2_desc/>
+    <menu_a3_name/>
+    <menu_a3_price/>
+    <menu_a3_desc/>
+    <menu_a4_name/>
+    <menu_a4_price/>
+    <menu_a4_desc/>
+    <menu_b1_name/>
+    <menu_b1_price/>
+    <menu_b1_desc/>
+    <menu_b2_name/>
+    <menu_b2_price/>
+    <menu_b2_desc/>
+    <menu_b3_name/>
+    <menu_b3_price/>
+    <menu_b3_desc/>
+    <menu_b4_name/>
+    <menu_b4_price/>
+    <menu_b4_desc/>
+    <menu_note/>
+  </item>
+  <item>
+    <record_type>price_row</record_type>
+    <id>REC12</id>
+    <sort_order>12</sort_order>
+    <active>true</active>
+    <category>Bundle</category>
+    <title>PRODUCT A + B</title>
+    <subtitle>two favourites, one visit</subtitle>
+    <headline>PRICE ROW - PRODUCT A + B</headline>
+    <headline_short/>
+    <body/>
+    <price>$8.00</price>
+    <price_note/>
+    <original_price/>
+    <badge/>
+    <cta/>
+    <image>https://placehold.co/170x95/png?text=PRODUCT+A+%2B+B</image>
+    <logo>https://placehold.co/300x120/png?text=Your+Logo</logo>
+    <background_color>#FFFFFF</background_color>
+    <accent_color>#0057B8</accent_color>
+    <website>www.yourbrand.com</website>
+    <footer_left>Offer valid while supplies last</footer_left>
+    <footer_center/>
+    <footer_right>www.yourbrand.com</footer_right>
+    <disclaimer>Prices and offers are DEMO placeholder values.</disclaimer>
+    <language>EN</language>
+    <valid_from>2026-12-11</valid_from>
+    <valid_to>2027-12-31</valid_to>
+    <menu_title/>
+    <menu_subtitle/>
+    <menu_section1_label/>
+    <menu_section2_label/>
+    <menu_a1_name/>
+    <menu_a1_price/>
+    <menu_a1_desc/>
+    <menu_a2_name/>
+    <menu_a2_price/>
+    <menu_a2_desc/>
+    <menu_a3_name/>
+    <menu_a3_price/>
+    <menu_a3_desc/>
+    <menu_a4_name/>
+    <menu_a4_price/>
+    <menu_a4_desc/>
+    <menu_b1_name/>
+    <menu_b1_price/>
+    <menu_b1_desc/>
+    <menu_b2_name/>
+    <menu_b2_price/>
+    <menu_b2_desc/>
+    <menu_b3_name/>
+    <menu_b3_price/>
+    <menu_b3_desc/>
+    <menu_b4_name/>
+    <menu_b4_price/>
+    <menu_b4_desc/>
+    <menu_note/>
+  </item>
+  <item>
+    <record_type>price_row</record_type>
+    <id>REC13</id>
+    <sort_order>13</sort_order>
+    <active>true</active>
+    <category>Bundle</category>
+    <title>PROMOTION</title>
+    <subtitle>promotion placeholder</subtitle>
+    <headline>PRICE ROW - PROMOTION</headline>
+    <headline_short/>
+    <body/>
+    <price>$0.00</price>
+    <price_note/>
+    <original_price/>
+    <badge/>
+    <cta/>
+    <image>https://placehold.co/170x95/png?text=PROMOTION</image>
+    <logo>https://placehold.co/300x120/png?text=Your+Logo</logo>
+    <background_color>#FFFFFF</background_color>
+    <accent_color>#0057B8</accent_color>
+    <website>www.yourbrand.com</website>
+    <footer_left>Offer valid while supplies last</footer_left>
+    <footer_center/>
+    <footer_right>www.yourbrand.com</footer_right>
+    <disclaimer>Prices and offers are DEMO placeholder values.</disclaimer>
+    <language>EN</language>
+    <valid_from>2026-12-11</valid_from>
+    <valid_to>2027-12-31</valid_to>
+    <menu_title/>
+    <menu_subtitle/>
+    <menu_section1_label/>
+    <menu_section2_label/>
+    <menu_a1_name/>
+    <menu_a1_price/>
+    <menu_a1_desc/>
+    <menu_a2_name/>
+    <menu_a2_price/>
+    <menu_a2_desc/>
+    <menu_a3_name/>
+    <menu_a3_price/>
+    <menu_a3_desc/>
+    <menu_a4_name/>
+    <menu_a4_price/>
+    <menu_a4_desc/>
+    <menu_b1_name/>
+    <menu_b1_price/>
+    <menu_b1_desc/>
+    <menu_b2_name/>
+    <menu_b2_price/>
+    <menu_b2_desc/>
+    <menu_b3_name/>
+    <menu_b3_price/>
+    <menu_b3_desc/>
+    <menu_b4_name/>
+    <menu_b4_price/>
+    <menu_b4_desc/>
+    <menu_note/>
+  </item>
+</items>
