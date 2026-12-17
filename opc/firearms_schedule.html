@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OPC Firearms schedule</title>
+<style>
+  html,body{margin:0;height:100%;background:#fff;font-family:"Segoe UI",Roboto,Arial,system-ui,sans-serif;color:#0B1F3A;overflow:hidden}
+  #wrap{position:absolute;inset:0;display:flex;flex-direction:column;padding:0.8vh 0.6vw;box-sizing:border-box}
+  table{border-collapse:separate;border-spacing:0;width:100%;flex:1;table-layout:fixed}
+  th,td{text-align:center;vertical-align:middle;padding:0}
+  col.name{width:12.5%}
+  thead tr.day th{background:#0B1F3A;color:#fff;font-weight:700;font-size:2.4vh;height:5.4vh;text-transform:uppercase;letter-spacing:.02em}
+  thead tr.day th.lab{color:#C9A227;text-align:left;padding-left:.8vw}
+  thead tr.lead th{font-size:1.7vh;font-weight:600;height:3.4vh;background:#F6F1E4;color:#0B1F3A}
+  thead tr.lead.alt th{background:#EDE7D8}
+  thead tr.lead th.lab{color:#5E6B7C;text-align:left;padding-left:.8vw;font-weight:700}
+  tbody td{font-size:1.9vh;font-weight:700}
+  tbody tr:nth-child(even){background:#FAF8F3}
+  tbody td.lab{text-align:left;padding-left:.8vw;font-weight:600;font-size:2.1vh}
+  .chip{display:block;margin:.35vh .25vw;border-radius:.6vh;line-height:2.9vh}
+  .dsep{border-left:3px solid #C9A227}
+  #legend{display:flex;align-items:center;gap:.6vw;padding:1vh .8vw 0;font-size:1.8vh;color:#5E6B7C;font-weight:600}
+  #legend .chip{display:inline-block;min-width:3vw;text-align:center;margin:0;padding:0 .4vw;font-weight:700}
+  #err{position:absolute;inset:0;display:none;align-items:center;justify-content:center;font-size:3vh;color:#5E6B7C}
+</style>
+</head>
+<body>
+<div id="wrap"><table id="t"></table><div id="legend"></div></div>
+<div id="err">Schedule not available</div>
+<script>
+(function(){
+  var COL={I:['#1F4E8C','#fff'],O:['#2E8C8A','#fff'],X:['#E4E8EE','#7A8696'],P1:['#C9A227','#0B1F3A'],P2:['#EBCF73','#0B1F3A'],RS:['#5B6F8C','#fff'],SR:['#7A5C99','#fff']};
+  var ORDER=['I','O','X','P1','P2','RS','SR'];
+  function color(v){var k=String(v).toUpperCase().replace(/\s+/g,'');if(COL[k])return COL[k];var h=0;for(var i=0;i<k.length;i++)h=(h*31+k.charCodeAt(i))%360;return['hsl('+h+',35%,45%)','#fff'];}
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function chip(v){if(!v)return'';var c=color(v);return'<span class="chip" style="background:'+c[0]+';color:'+c[1]+'">'+esc(v)+'</span>';}
+  function load(){
+    var src=(new URLSearchParams(location.search).get('feed'))||'opc_firearms_schedule.xml';
+    fetch(src+(src.indexOf('?')<0?'?':'&')+'t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text();}).then(function(x){
+      var d=new DOMParser().parseFromString(x,'application/xml');
+      var items=[].slice.call(d.getElementsByTagName('item'));
+      var recs=items.map(function(it){var o={};[].slice.call(it.children).forEach(function(c){o[c.localName]=c.textContent.trim();});return o;});
+      var keys=Object.keys(recs[0]||{}).filter(function(k){return /^s\d+$/.test(k);}).sort();
+      var days=recs.filter(function(r){return r.row_type==='days';})[0]||{};
+      var lead=recs.filter(function(r){return r.row_type==='session'||r.row_type==='class';});
+      var ppl=recs.filter(function(r){return r.row_type==='instructor';});
+      var groups=[];keys.forEach(function(k,i){var lab=days[k]||'';if(groups.length&&groups[groups.length-1].lab===lab)groups[groups.length-1].n++;else groups.push({lab:lab,n:1,start:i});});
+      var starts={};groups.forEach(function(g){starts[g.start]=1;});
+      var sep=function(i){return starts[i]?' class="dsep"':'';};
+      var h='<colgroup><col class="name">'+keys.map(function(){return'<col>';}).join('')+'</colgroup><thead><tr class="day"><th class="lab">INSTRUCTOR</th>'+groups.map(function(g){return'<th colspan="'+g.n+'" class="dsep">'+esc(g.lab)+'</th>';}).join('')+'</tr>';
+      lead.forEach(function(r,ri){h+='<tr class="lead'+(ri%2?' alt':'')+'"><th class="lab">'+esc(String(r.name).toUpperCase())+'</th>'+keys.map(function(k,i){return'<th'+sep(i)+'>'+esc(r[k]||'')+'</th>';}).join('')+'</tr>';});
+      h+='</thead><tbody>';
+      var codes=[];
+      ppl.forEach(function(r){h+='<tr><td class="lab">'+esc(r.name)+'</td>'+keys.map(function(k,i){var v=r[k]||'';if(v&&codes.indexOf(v)<0)codes.push(v);return'<td'+sep(i)+'>'+chip(v)+'</td>';}).join('')+'</tr>';});
+      h+='</tbody>';
+      document.getElementById('t').innerHTML=h;
+      codes.sort(function(a,b){return(ORDER.indexOf(a)+1||99)-(ORDER.indexOf(b)+1||99);});
+      document.getElementById('legend').innerHTML='Codes as listed in the department schedule:'+codes.map(chip).join('');
+      document.getElementById('err').style.display='none';
+    }).catch(function(){document.getElementById('err').style.display='flex';});
+  }
+  load(); setInterval(load,5*60*1000);
+})();
+</script>
+</body>
+</html>
