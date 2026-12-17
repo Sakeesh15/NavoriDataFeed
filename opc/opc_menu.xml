@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<items>
+  <!-- OPC cafeteria menu feed. Record 1 = Breakfast, 2 = Lunch, 3 = Dinner. Published by the OPC Signage Uploader from the Excel menu. -->
+  <item>
+    <meal>Breakfast</meal>
+    <week>Week 5</week>
+    <served />
+    <mon_main>Scrambled eggs and bacon</mon_main>
+    <mon_sides>Toast, home fries, fresh fruit</mon_sides>
+    <tue_main>Pancakes with maple syrup</tue_main>
+    <tue_sides>Sausage, yogurt, fresh fruit</tue_sides>
+    <wed_main>Breakfast sandwich</wed_main>
+    <wed_sides>Egg, cheese and turkey bacon on an English muffin</wed_sides>
+    <thu_main>French toast</thu_main>
+    <thu_sides>Bacon, fresh fruit</thu_sides>
+    <fri_main>Breakfast burrito</fri_main>
+    <fri_sides>Eggs, peppers, cheese, salsa</fri_sides>
+    <updated>2026-12-17 14:51</updated>
+  </item>
+  <item>
+    <meal>Lunch</meal>
+    <week>Week 5</week>
+    <served />
+    <mon_main>Chicken bacon ranch wrap (Halal)</mon_main>
+    <mon_sides>Grilled chicken, lettuce, bacon, crispy onion, ranch; poutine with gravy and cheese curds</mon_sides>
+    <tue_main>Loaded Mexi fries (Halal)</tue_main>
+    <tue_sides>Fries, chili, cheese sauce, sour cream, diced tomato and onion, scallions</tue_sides>
+    <wed_main>Chicken BLT</wed_main>
+    <wed_sides>Seasoned chicken breast, bacon, lettuce and cheese on a bun; fries</wed_sides>
+    <thu_main>Chicken shawarma (Halal)</thu_main>
+    <thu_sides>Pita, hummus, pickled turnip, diced cucumber; fries</thu_sides>
+    <fri_main>Burgers (Halal)</fri_main>
+    <fri_sides>All-beef burger, lettuce, tomato, cheese; fries</fri_sides>
+    <updated>2026-12-17 14:51</updated>
+  </item>
+  <item>
+    <meal>Dinner</meal>
+    <week>Week 5</week>
+    <served />
+    <mon_main>Baked tortellini with stuffed chicken parm</mon_main>
+    <mon_sides>Garlic bread, Caesar salad</mon_sides>
+    <tue_main>Marinated pork loin / Chicken scaloppini with sauce</tue_main>
+    <tue_sides>Scalloped potatoes, vegetables</tue_sides>
+    <wed_main>Shepherd's pie (Halal) / Tilapia (Halal)</wed_main>
+    <wed_sides>Mashed potatoes, gravy, vegetables, dinner roll</wed_sides>
+    <thu_main>Apple rosemary spiced bone-in chicken breast / Fried haddock (Halal)</thu_main>
+    <thu_sides>Minis, vegetables</thu_sides>
+    <fri_main>Chef's Choice</fri_main>
+    <fri_sides />
+    <updated>2026-12-17 14:51</updated>
+  </item>
+</items>
