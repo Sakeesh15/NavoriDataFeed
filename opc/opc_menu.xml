@@ -5,8 +5,8 @@
     <meal>Breakfast</meal>
     <week>Week 5</week>
     <served />
-    <mon_main>Scrambled eggs and bacon</mon_main>
-    <mon_sides>Toast, home fries, fresh fruit</mon_sides>
+    <mon_main>Hotdogs &amp; Sausages</mon_main>
+    <mon_sides>Fries &amp; Eggs</mon_sides>
     <tue_main>Pancakes with maple syrup</tue_main>
     <tue_sides>Sausage, yogurt, fresh fruit</tue_sides>
     <wed_main>Breakfast sandwich</wed_main>
@@ -15,7 +15,7 @@
     <thu_sides>Bacon, fresh fruit</thu_sides>
     <fri_main>Breakfast burrito</fri_main>
     <fri_sides>Eggs, peppers, cheese, salsa</fri_sides>
-    <updated>2026-12-17 14:51</updated>
+    <updated>2026-12-21 21:06</updated>
   </item>
   <item>
     <meal>Lunch</meal>
@@ -31,7 +31,7 @@
     <thu_sides>Pita, hummus, pickled turnip, diced cucumber; fries</thu_sides>
     <fri_main>Burgers (Halal)</fri_main>
     <fri_sides>All-beef burger, lettuce, tomato, cheese; fries</fri_sides>
-    <updated>2026-12-17 14:51</updated>
+    <updated>2026-12-21 21:06</updated>
   </item>
   <item>
     <meal>Dinner</meal>
@@ -47,6 +47,6 @@
     <thu_sides>Minis, vegetables</thu_sides>
     <fri_main>Chef's Choice</fri_main>
     <fri_sides />
-    <updated>2026-12-17 14:51</updated>
+    <updated>2026-12-21 21:06</updated>
   </item>
 </items>
