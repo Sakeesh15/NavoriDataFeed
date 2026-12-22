@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <items>
-  <!-- OPC Firearms department feed: week, dates and notes from the weekly Word schedule. -->
+  <!-- OPC Firearms department feed: week, dates and notes. Published by the OPC Signage Editor. -->
   <item>
     <department>Firearms Department</department>
     <week_title>Week 12</week_title>
-    <dates>30 Nov – 4 Dec 2026</dates>
+    <dates>20 Dec – 31 Dec 2026</dates>
     <notes>Drolet on A/L. Lynch/Whittle = Facilitators</notes>
     <schedule_page>https://sakeesh15.github.io/NavoriDataFeed/opc/firearms_schedule.html</schedule_page>
-    <updated>2026-12-17 10:05</updated>
+    <updated>2026-12-22 15:16</updated>
   </item>
 </items>
