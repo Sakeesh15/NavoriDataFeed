@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <items>
-  <!-- OPC cafeteria menu feed. Record 1 = Breakfast, 2 = Lunch, 3 = Dinner. promo = tagline on the special; <day>_main = special of the day (second choice after "/" is listed with the other dishes); <day>_others and daily = other dishes, separated by ";" as "Name — description". Published by the OPC Signage Editor. -->
+  <!-- OPC cafeteria menu feed. Record 1 = Breakfast, 2 = Lunch, 3 = Dinner. promo = tagline on the special; <day>_main = special of the day (second choice after "/" is listed with the other dishes); <day>_others and daily = other dishes, separated by ";" as "Name — description". Fields from <day>_day onward are generated for the Navori templates. Published by the OPC Signage Editor. -->
   <item>
     <meal>Breakfast</meal>
     <week>Week 5</week>
@@ -22,7 +22,72 @@
     <fri_sides>Eggs, peppers, cheese, salsa</fri_sides>
     <fri_others />
     <daily>Oatmeal bar — brown sugar, raisins, berries; Yogurt parfait — granola and fruit; Fresh fruit cup; Toast &amp; bagels — butter, jam, cream cheese; Coffee &amp; tea — freshly brewed</daily>
-    <updated>2026-12-22 10:35</updated>
+    <mon_day>MONDAY</mon_day>
+    <mon_special>Hotdogs &amp; Sausages</mon_special>
+    <mon_halal />
+    <mon_o1>Oatmeal bar</mon_o1>
+    <mon_o1d>brown sugar, raisins, berries · every day</mon_o1d>
+    <mon_o2>Yogurt parfait</mon_o2>
+    <mon_o2d>granola and fruit · every day</mon_o2d>
+    <mon_o3>Fresh fruit cup</mon_o3>
+    <mon_o3d>Every day</mon_o3d>
+    <mon_o4>Toast &amp; bagels</mon_o4>
+    <mon_o4d>butter, jam, cream cheese · every day</mon_o4d>
+    <mon_o5>Coffee &amp; tea</mon_o5>
+    <mon_o5d>freshly brewed · every day</mon_o5d>
+    <tue_day>TUESDAY</tue_day>
+    <tue_special>Pancakes with maple syrup</tue_special>
+    <tue_halal />
+    <tue_o1>Oatmeal bar</tue_o1>
+    <tue_o1d>brown sugar, raisins, berries · every day</tue_o1d>
+    <tue_o2>Yogurt parfait</tue_o2>
+    <tue_o2d>granola and fruit · every day</tue_o2d>
+    <tue_o3>Fresh fruit cup</tue_o3>
+    <tue_o3d>Every day</tue_o3d>
+    <tue_o4>Toast &amp; bagels</tue_o4>
+    <tue_o4d>butter, jam, cream cheese · every day</tue_o4d>
+    <tue_o5>Coffee &amp; tea</tue_o5>
+    <tue_o5d>freshly brewed · every day</tue_o5d>
+    <wed_day>WEDNESDAY</wed_day>
+    <wed_special>Breakfast sandwich</wed_special>
+    <wed_halal />
+    <wed_o1>Oatmeal bar</wed_o1>
+    <wed_o1d>brown sugar, raisins, berries · every day</wed_o1d>
+    <wed_o2>Yogurt parfait</wed_o2>
+    <wed_o2d>granola and fruit · every day</wed_o2d>
+    <wed_o3>Fresh fruit cup</wed_o3>
+    <wed_o3d>Every day</wed_o3d>
+    <wed_o4>Toast &amp; bagels</wed_o4>
+    <wed_o4d>butter, jam, cream cheese · every day</wed_o4d>
+    <wed_o5>Coffee &amp; tea</wed_o5>
+    <wed_o5d>freshly brewed · every day</wed_o5d>
+    <thu_day>THURSDAY</thu_day>
+    <thu_special>French toast</thu_special>
+    <thu_halal />
+    <thu_o1>Oatmeal bar</thu_o1>
+    <thu_o1d>brown sugar, raisins, berries · every day</thu_o1d>
+    <thu_o2>Yogurt parfait</thu_o2>
+    <thu_o2d>granola and fruit · every day</thu_o2d>
+    <thu_o3>Fresh fruit cup</thu_o3>
+    <thu_o3d>Every day</thu_o3d>
+    <thu_o4>Toast &amp; bagels</thu_o4>
+    <thu_o4d>butter, jam, cream cheese · every day</thu_o4d>
+    <thu_o5>Coffee &amp; tea</thu_o5>
+    <thu_o5d>freshly brewed · every day</thu_o5d>
+    <fri_day>FRIDAY</fri_day>
+    <fri_special>Breakfast burrito</fri_special>
+    <fri_halal />
+    <fri_o1>Oatmeal bar</fri_o1>
+    <fri_o1d>brown sugar, raisins, berries · every day</fri_o1d>
+    <fri_o2>Yogurt parfait</fri_o2>
+    <fri_o2d>granola and fruit · every day</fri_o2d>
+    <fri_o3>Fresh fruit cup</fri_o3>
+    <fri_o3d>Every day</fri_o3d>
+    <fri_o4>Toast &amp; bagels</fri_o4>
+    <fri_o4d>butter, jam, cream cheese · every day</fri_o4d>
+    <fri_o5>Coffee &amp; tea</fri_o5>
+    <fri_o5d>freshly brewed · every day</fri_o5d>
+    <updated>2026-12-22 10:53</updated>
   </item>
   <item>
     <meal>Lunch</meal>
@@ -44,8 +109,73 @@
     <fri_main>Burgers (Halal)</fri_main>
     <fri_sides>All-beef burger, lettuce, tomato, cheese; fries</fri_sides>
     <fri_others />
-    <daily>Soup of the day; Salad bar — build your own; Deli sandwich — made to order</daily>
-    <updated>2026-12-22 10:35</updated>
+    <daily>Soup of the day; Salad bar — build your own; Deli sandwich — made to order; Fresh fruit cup; Beverages — coffee, tea, juice</daily>
+    <mon_day>MONDAY</mon_day>
+    <mon_special>Chicken bacon ranch wrap</mon_special>
+    <mon_halal>★ HALAL</mon_halal>
+    <mon_o1>Soup of the day</mon_o1>
+    <mon_o1d>Every day</mon_o1d>
+    <mon_o2>Salad bar</mon_o2>
+    <mon_o2d>build your own · every day</mon_o2d>
+    <mon_o3>Deli sandwich</mon_o3>
+    <mon_o3d>made to order · every day</mon_o3d>
+    <mon_o4>Fresh fruit cup</mon_o4>
+    <mon_o4d>Every day</mon_o4d>
+    <mon_o5>Beverages</mon_o5>
+    <mon_o5d>coffee, tea, juice · every day</mon_o5d>
+    <tue_day>TUESDAY</tue_day>
+    <tue_special>Loaded Mexi fries</tue_special>
+    <tue_halal>★ HALAL</tue_halal>
+    <tue_o1>Soup of the day</tue_o1>
+    <tue_o1d>Every day</tue_o1d>
+    <tue_o2>Salad bar</tue_o2>
+    <tue_o2d>build your own · every day</tue_o2d>
+    <tue_o3>Deli sandwich</tue_o3>
+    <tue_o3d>made to order · every day</tue_o3d>
+    <tue_o4>Fresh fruit cup</tue_o4>
+    <tue_o4d>Every day</tue_o4d>
+    <tue_o5>Beverages</tue_o5>
+    <tue_o5d>coffee, tea, juice · every day</tue_o5d>
+    <wed_day>WEDNESDAY</wed_day>
+    <wed_special>Chicken BLT</wed_special>
+    <wed_halal />
+    <wed_o1>Soup of the day</wed_o1>
+    <wed_o1d>Every day</wed_o1d>
+    <wed_o2>Salad bar</wed_o2>
+    <wed_o2d>build your own · every day</wed_o2d>
+    <wed_o3>Deli sandwich</wed_o3>
+    <wed_o3d>made to order · every day</wed_o3d>
+    <wed_o4>Fresh fruit cup</wed_o4>
+    <wed_o4d>Every day</wed_o4d>
+    <wed_o5>Beverages</wed_o5>
+    <wed_o5d>coffee, tea, juice · every day</wed_o5d>
+    <thu_day>THURSDAY</thu_day>
+    <thu_special>Chicken shawarma</thu_special>
+    <thu_halal>★ HALAL</thu_halal>
+    <thu_o1>Soup of the day</thu_o1>
+    <thu_o1d>Every day</thu_o1d>
+    <thu_o2>Salad bar</thu_o2>
+    <thu_o2d>build your own · every day</thu_o2d>
+    <thu_o3>Deli sandwich</thu_o3>
+    <thu_o3d>made to order · every day</thu_o3d>
+    <thu_o4>Fresh fruit cup</thu_o4>
+    <thu_o4d>Every day</thu_o4d>
+    <thu_o5>Beverages</thu_o5>
+    <thu_o5d>coffee, tea, juice · every day</thu_o5d>
+    <fri_day>FRIDAY</fri_day>
+    <fri_special>Burgers</fri_special>
+    <fri_halal>★ HALAL</fri_halal>
+    <fri_o1>Soup of the day</fri_o1>
+    <fri_o1d>Every day</fri_o1d>
+    <fri_o2>Salad bar</fri_o2>
+    <fri_o2d>build your own · every day</fri_o2d>
+    <fri_o3>Deli sandwich</fri_o3>
+    <fri_o3d>made to order · every day</fri_o3d>
+    <fri_o4>Fresh fruit cup</fri_o4>
+    <fri_o4d>Every day</fri_o4d>
+    <fri_o5>Beverages</fri_o5>
+    <fri_o5d>coffee, tea, juice · every day</fri_o5d>
+    <updated>2026-12-22 10:53</updated>
   </item>
   <item>
     <meal>Dinner</meal>
@@ -67,7 +197,72 @@
     <fri_main>Chef's Choice</fri_main>
     <fri_sides />
     <fri_others />
-    <daily>Soup of the day; Salad bar — build your own; Dessert of the day</daily>
-    <updated>2026-12-22 10:35</updated>
+    <daily>Soup of the day; Salad bar — build your own; Dessert of the day; Beverages — coffee, tea, juice</daily>
+    <mon_day>MONDAY</mon_day>
+    <mon_special>Baked tortellini with stuffed chicken parm</mon_special>
+    <mon_halal />
+    <mon_o1>Soup of the day</mon_o1>
+    <mon_o1d>Every day</mon_o1d>
+    <mon_o2>Salad bar</mon_o2>
+    <mon_o2d>build your own · every day</mon_o2d>
+    <mon_o3>Dessert of the day</mon_o3>
+    <mon_o3d>Every day</mon_o3d>
+    <mon_o4>Beverages</mon_o4>
+    <mon_o4d>coffee, tea, juice · every day</mon_o4d>
+    <mon_o5 />
+    <mon_o5d />
+    <tue_day>TUESDAY</tue_day>
+    <tue_special>Marinated pork loin</tue_special>
+    <tue_halal />
+    <tue_o1>Chicken scaloppini with sauce</tue_o1>
+    <tue_o1d>Also today</tue_o1d>
+    <tue_o2>Soup of the day</tue_o2>
+    <tue_o2d>Every day</tue_o2d>
+    <tue_o3>Salad bar</tue_o3>
+    <tue_o3d>build your own · every day</tue_o3d>
+    <tue_o4>Dessert of the day</tue_o4>
+    <tue_o4d>Every day</tue_o4d>
+    <tue_o5>Beverages</tue_o5>
+    <tue_o5d>coffee, tea, juice · every day</tue_o5d>
+    <wed_day>WEDNESDAY</wed_day>
+    <wed_special>Shepherd's pie</wed_special>
+    <wed_halal>★ HALAL</wed_halal>
+    <wed_o1>Tilapia (Halal)</wed_o1>
+    <wed_o1d>Also today</wed_o1d>
+    <wed_o2>Soup of the day</wed_o2>
+    <wed_o2d>Every day</wed_o2d>
+    <wed_o3>Salad bar</wed_o3>
+    <wed_o3d>build your own · every day</wed_o3d>
+    <wed_o4>Dessert of the day</wed_o4>
+    <wed_o4d>Every day</wed_o4d>
+    <wed_o5>Beverages</wed_o5>
+    <wed_o5d>coffee, tea, juice · every day</wed_o5d>
+    <thu_day>THURSDAY</thu_day>
+    <thu_special>Apple rosemary spiced bone-in chicken breast</thu_special>
+    <thu_halal />
+    <thu_o1>Fried haddock (Halal)</thu_o1>
+    <thu_o1d>Also today</thu_o1d>
+    <thu_o2>Soup of the day</thu_o2>
+    <thu_o2d>Every day</thu_o2d>
+    <thu_o3>Salad bar</thu_o3>
+    <thu_o3d>build your own · every day</thu_o3d>
+    <thu_o4>Dessert of the day</thu_o4>
+    <thu_o4d>Every day</thu_o4d>
+    <thu_o5>Beverages</thu_o5>
+    <thu_o5d>coffee, tea, juice · every day</thu_o5d>
+    <fri_day>FRIDAY</fri_day>
+    <fri_special>Chef's Choice</fri_special>
+    <fri_halal />
+    <fri_o1>Soup of the day</fri_o1>
+    <fri_o1d>Every day</fri_o1d>
+    <fri_o2>Salad bar</fri_o2>
+    <fri_o2d>build your own · every day</fri_o2d>
+    <fri_o3>Dessert of the day</fri_o3>
+    <fri_o3d>Every day</fri_o3d>
+    <fri_o4>Beverages</fri_o4>
+    <fri_o4d>coffee, tea, juice · every day</fri_o4d>
+    <fri_o5 />
+    <fri_o5d />
+    <updated>2026-12-22 10:53</updated>
   </item>
 </items>
