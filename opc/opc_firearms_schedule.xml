@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <items>
-  <!-- OPC Firearms weekly schedule, Week 12 (20 Dec – 31 Dec 2026). Record 1 = day of each slot, 2 = session, 3 = class, then one record per instructor. s01-s20 = class slots in order. Codes kept as in the department schedule. Published by the OPC Signage Editor. -->
+  <!-- OPC Firearms weekly schedule, Week 12 (21 Dec – 25 Dec 2026). Record 1 = day of each slot, 2 = session, 3 = class, then one record per instructor. s01-s20 = class slots in order. Codes kept as in the department schedule. Published by the OPC Signage Editor. -->
   <item>
     <row_type>days</row_type>
     <name>DAY</name>
-    <s01>Monday 30</s01>
-    <s02>Monday 30</s02>
-    <s03>Monday 30</s03>
-    <s04>Monday 30</s04>
-    <s05>Tuesday 1</s05>
-    <s06>Tuesday 1</s06>
-    <s07>Tuesday 1</s07>
-    <s08>Tuesday 1</s08>
-    <s09>Wednesday 2</s09>
-    <s10>Wednesday 2</s10>
-    <s11>Wednesday 2</s11>
-    <s12>Wednesday 2</s12>
-    <s13>Thursday 3</s13>
-    <s14>Thursday 3</s14>
-    <s15>Thursday 3</s15>
-    <s16>Thursday 3</s16>
-    <s17>Friday 4</s17>
-    <s18>Friday 4</s18>
-    <s19>Friday 4</s19>
-    <s20>Friday 4</s20>
+    <s01>Monday 21</s01>
+    <s02>Monday 21</s02>
+    <s03>Monday 21</s03>
+    <s04>Monday 21</s04>
+    <s05>Tuesday 22</s05>
+    <s06>Tuesday 22</s06>
+    <s07>Tuesday 22</s07>
+    <s08>Tuesday 22</s08>
+    <s09>Wednesday 23</s09>
+    <s10>Wednesday 23</s10>
+    <s11>Wednesday 23</s11>
+    <s12>Wednesday 23</s12>
+    <s13>Thursday 24</s13>
+    <s14>Thursday 24</s14>
+    <s15>Thursday 24</s15>
+    <s16>Thursday 24</s16>
+    <s17>Friday 25</s17>
+    <s18>Friday 25</s18>
+    <s19>Friday 25</s19>
+    <s20>Friday 25</s20>
   </item>
   <item>
     <row_type>session</row_type>
@@ -79,7 +79,7 @@
     <s01>I</s01>
     <s02 />
     <s03 />
-    <s04>X</s04>
+    <s04>P2</s04>
     <s05 />
     <s06 />
     <s07 />
