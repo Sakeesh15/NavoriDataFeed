@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <items>
-  <!-- OPC Firearms weekly schedule, Week 12 (30 Nov - 4 Dec 2026). Record 1 = day of each slot, 2 = session, 3 = class, then one record per instructor. s01-s20 = class slots in order. Codes kept as in the department schedule. -->
+  <!-- OPC Firearms weekly schedule, Week 12 (20 Dec – 31 Dec 2026). Record 1 = day of each slot, 2 = session, 3 = class, then one record per instructor. s01-s20 = class slots in order. Codes kept as in the department schedule. Published by the OPC Signage Editor. -->
   <item>
     <row_type>days</row_type>
     <name>DAY</name>
@@ -79,7 +79,7 @@
     <s01>I</s01>
     <s02 />
     <s03 />
-    <s04>P2</s04>
+    <s04>X</s04>
     <s05 />
     <s06 />
     <s07 />
