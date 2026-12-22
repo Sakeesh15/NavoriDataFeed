@@ -118,7 +118,7 @@
     <fri_o5>Coffee and tea</fri_o5>
     <fri_o5d>freshly brewed · every day</fri_o5d>
     <fri_o5img>https://sakeesh15.github.io/NavoriDataFeed/opc/icons/breakfast_coffee.png</fri_o5img>
-    <updated>2026-12-22 15:10</updated>
+    <updated>2026-12-22 15:12</updated>
   </item>
   <item>
     <meal>Lunch</meal>
@@ -237,7 +237,7 @@
     <fri_o5>Beverages</fri_o5>
     <fri_o5d>coffee, tea, juice · every day</fri_o5d>
     <fri_o5img>https://sakeesh15.github.io/NavoriDataFeed/opc/icons/lunch_juice.png</fri_o5img>
-    <updated>2026-12-22 15:10</updated>
+    <updated>2026-12-22 15:12</updated>
   </item>
   <item>
     <meal>Dinner</meal>
@@ -260,7 +260,7 @@
     <fri_sides />
     <fri_others />
     <daily>Soup of the day; Salad bar — build your own; Dessert of the day; Fresh fruit cup; Beverages — coffee, tea, juice</daily>
-    <icons />
+    <icons>special:Shepherd's pie=custom_dinner_special-shepherd-s-pie_mxz53fd5.png; special:Marinated pork loin=custom_dinner_special-marinated-pork-loin_mxz544jd.png; special:Chef's Choice=custom_dinner_special-chef-s-choice_mxz54aqe.png</icons>
     <mon_day>MONDAY</mon_day>
     <mon_special>Baked tortellini with stuffed chicken parm</mon_special>
     <mon_halal />
@@ -283,7 +283,7 @@
     <tue_day>TUESDAY</tue_day>
     <tue_special>Marinated pork loin</tue_special>
     <tue_halal />
-    <tue_specialimg>https://sakeesh15.github.io/NavoriDataFeed/opc/icons/special_dinner_drumstick.png</tue_specialimg>
+    <tue_specialimg>https://sakeesh15.github.io/NavoriDataFeed/opc/icons/custom_dinner_special-marinated-pork-loin_mxz544jd.png</tue_specialimg>
     <tue_o1>Chicken scaloppini with sauce</tue_o1>
     <tue_o1d>Also today</tue_o1d>
     <tue_o1img>https://sakeesh15.github.io/NavoriDataFeed/opc/icons/dinner_drumstick.png</tue_o1img>
@@ -302,7 +302,7 @@
     <wed_day>WEDNESDAY</wed_day>
     <wed_special>Shepherd's pie</wed_special>
     <wed_halal>★ HALAL</wed_halal>
-    <wed_specialimg>https://sakeesh15.github.io/NavoriDataFeed/opc/icons/special_dinner_pasta.png</wed_specialimg>
+    <wed_specialimg>https://sakeesh15.github.io/NavoriDataFeed/opc/icons/custom_dinner_special-shepherd-s-pie_mxz53fd5.png</wed_specialimg>
     <wed_o1>Tilapia (Halal)</wed_o1>
     <wed_o1d>Also today</wed_o1d>
     <wed_o1img>https://sakeesh15.github.io/NavoriDataFeed/opc/icons/dinner_fish.png</wed_o1img>
@@ -340,7 +340,7 @@
     <fri_day>FRIDAY</fri_day>
     <fri_special>Chef's Choice</fri_special>
     <fri_halal />
-    <fri_specialimg>https://sakeesh15.github.io/NavoriDataFeed/opc/icons/special_dinner_cloche.png</fri_specialimg>
+    <fri_specialimg>https://sakeesh15.github.io/NavoriDataFeed/opc/icons/custom_dinner_special-chef-s-choice_mxz54aqe.png</fri_specialimg>
     <fri_o1>Soup of the day</fri_o1>
     <fri_o1d>Every day</fri_o1d>
     <fri_o1img>https://sakeesh15.github.io/NavoriDataFeed/opc/icons/dinner_soup.png</fri_o1img>
@@ -356,6 +356,6 @@
     <fri_o5>Beverages</fri_o5>
     <fri_o5d>coffee, tea, juice · every day</fri_o5d>
     <fri_o5img>https://sakeesh15.github.io/NavoriDataFeed/opc/icons/dinner_juice.png</fri_o5img>
-    <updated>2026-12-22 15:10</updated>
+    <updated>2026-12-22 15:12</updated>
   </item>
 </items>
