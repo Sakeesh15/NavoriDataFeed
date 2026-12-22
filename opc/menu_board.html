@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OPC Cafeteria Menu Board</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  :root{
+    --navy:#0B1F3A; --navy2:#13305A; --navy3:#1B3C6B; --gold:#C9A227; --gold2:#E9C95A;
+    --paper:#F6F3EC; --soft:#B8C4D6; --white:#fff;
+  }
+  html,body{margin:0;height:100%;background:#050d19;overflow:hidden}
+  body{font-family:"Inter","Segoe UI",Roboto,Arial,sans-serif;color:var(--white)}
+  #stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;
+    background:radial-gradient(1200px 900px at 18% 55%,#173A69 0%,var(--navy) 60%,#07152a 100%)}
+  /* drifting food line-art pattern */
+  #pattern{position:absolute;inset:-200px;opacity:.045;animation:drift 90s linear infinite}
+  @keyframes drift{from{transform:translate(0,0)}to{transform:translate(-400px,-200px)}}
+  .glow{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35;animation:float 18s ease-in-out infinite alternate}
+  @keyframes float{to{transform:translate(80px,-60px) scale(1.15)}}
+
+  header{position:absolute;left:70px;right:70px;top:46px;height:120px;display:flex;align-items:center;gap:28px}
+  .mealicon{width:110px;height:110px;flex:none}
+  .kicker{font-size:24px;font-weight:700;letter-spacing:.18em;color:var(--gold)}
+  .title{font-size:92px;font-weight:800;line-height:.95;letter-spacing:-.01em}
+  .right{margin-left:auto;text-align:right}
+  .clock{font-size:64px;font-weight:700;font-variant-numeric:tabular-nums}
+  .date{font-size:26px;color:var(--soft);margin-top:2px}
+  .rule{position:absolute;left:70px;right:70px;top:186px;height:3px;background:linear-gradient(90deg,var(--gold),rgba(201,162,39,0))}
+
+  /* featured "today" panel */
+  #feature{position:absolute;left:70px;top:222px;width:780px;height:730px;border-radius:28px;
+    background:linear-gradient(160deg,#1d3f70,#112a4d);
+    border:2px solid rgba(201,162,39,.55);box-shadow:0 30px 80px rgba(0,0,0,.35);overflow:hidden}
+  #feature .badge{position:absolute;left:44px;top:40px;padding:10px 22px;border-radius:999px;background:var(--gold);
+    color:var(--navy);font-weight:800;font-size:26px;letter-spacing:.12em}
+  #feature .fday{position:absolute;left:44px;top:104px;font-size:30px;color:var(--soft);font-weight:700;letter-spacing:.14em}
+  #plate{position:absolute;right:40px;top:40px;width:300px;height:300px}
+  #plate .ring{animation:spin 40s linear infinite;transform-origin:150px 150px}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .steam path{fill:none;stroke:rgba(255,255,255,.55);stroke-width:5;stroke-linecap:round;
+    animation:steam 3.2s ease-in-out infinite;opacity:0}
+  .steam path:nth-child(2){animation-delay:1s}.steam path:nth-child(3){animation-delay:2s}
+  @keyframes steam{0%{opacity:0;transform:translateY(14px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-34px)}}
+  #fbody{position:absolute;left:44px;right:44px;bottom:46px;top:370px;display:flex;flex-direction:column;justify-content:flex-end;gap:18px}
+  #fname{font-size:64px;font-weight:800;line-height:1.05}
+  #fsides{font-size:32px;line-height:1.35;color:var(--paper)}
+  #fhalal{align-self:flex-start;padding:8px 20px;border-radius:999px;border:2px solid var(--gold);
+    color:var(--gold2);font-weight:800;font-size:24px;letter-spacing:.12em}
+  .shine{position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.10) 45%,transparent 60%);
+    transform:translateX(-100%);animation:shine 7s ease-in-out infinite}
+  @keyframes shine{0%,55%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+
+  /* week strip */
+  #week{position:absolute;left:890px;right:70px;top:222px;height:730px;display:flex;flex-direction:column;gap:14px}
+  .wk-h{display:flex;justify-content:space-between;align-items:baseline;font-size:26px;color:var(--soft);font-weight:700;letter-spacing:.14em}
+  .wk-h b{color:var(--gold)}
+  .day{flex:1;display:flex;align-items:center;gap:22px;padding:0 26px;border-radius:20px;background:#132c50;
+    border:1px solid rgba(255,255,255,.08);opacity:0;transform:translateX(60px);animation:slidein .8s cubic-bezier(.2,.8,.2,1) forwards;position:relative}
+  .day.today{background:linear-gradient(90deg,#4a4a2e,#172f50);box-shadow:0 0 0 2px var(--gold),0 10px 40px rgba(201,162,39,.25);border-color:var(--gold)}
+  .day.past{opacity:.45!important}
+  @keyframes slidein{to{opacity:1;transform:none}}
+  .day .dn{width:84px;flex:none;font-size:26px;font-weight:800;color:var(--gold);letter-spacing:.1em}
+  .day svg{width:92px;height:92px;flex:none}
+  .day .txt{min-width:0}
+  .day .m{font-size:31px;font-weight:700;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .day .s{font-size:21px;color:var(--soft);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .day .h{position:absolute;right:20px;top:12px;font-size:15px;font-weight:800;color:var(--gold2);letter-spacing:.12em}
+
+  /* ticker */
+  footer{position:absolute;left:0;right:0;bottom:0;height:92px;background:rgba(5,13,25,.75);border-top:2px solid var(--gold);overflow:hidden}
+  #tick{position:absolute;top:0;height:92px;line-height:92px;white-space:nowrap;font-size:30px;color:var(--paper);
+    animation:tick 40s linear infinite;padding-left:100%}
+  #tick span{margin:0 46px}#tick i{color:var(--gold);font-style:normal}
+  @keyframes tick{to{transform:translateX(-100%)}}
+</style>
+</head>
+<body>
+<div id="stage">
+  <svg id="pattern" width="2400" height="1500"></svg>
+  <div class="glow" style="left:-120px;top:420px;width:700px;height:700px;background:#2a5fa8"></div>
+  <div class="glow" style="right:-160px;top:-180px;width:640px;height:640px;background:#C9A227;opacity:.16;animation-duration:24s"></div>
+
+  <header>
+    <svg class="mealicon" id="mealicon" viewBox="-200 -200 400 400"></svg>
+    <div>
+      <div class="kicker">ONTARIO POLICE COLLEGE · CAFETERIA</div>
+      <div class="title" id="title">Lunch</div>
+    </div>
+    <div class="right">
+      <div class="clock" id="clock">--:--</div>
+      <div class="date" id="date"></div>
+    </div>
+  </header>
+  <div class="rule"></div>
+
+  <section id="feature">
+    <div class="shine"></div>
+    <div class="badge" id="fbadge">TODAY'S SPECIAL</div>
+    <div class="fday" id="fday"></div>
+    <svg id="plate" viewBox="0 0 300 300"></svg>
+    <div id="fbody"><div id="fname"></div><div id="fsides"></div><div id="fhalal">HALAL</div></div>
+  </section>
+
+  <section id="week">
+    <div class="wk-h"><span>THIS WEEK</span><b id="wk"></b></div>
+  </section>
+
+  <footer><div id="tick"></div></footer>
+</div>
+
+<script>
+(function(){
+  // ---------- scale the 1920x1080 stage to the screen ----------
+  const stage=document.getElementById('stage');
+  function fit(){const s=Math.min(innerWidth/1920,innerHeight/1080);
+    stage.style.transform=`translate(${(innerWidth-1920*s)/2}px,${(innerHeight-1080*s)/2}px) scale(${s})`;}
+  addEventListener('resize',fit);fit();
+
+  // ---------- line-art motifs (same drawings as the dish icons) ----------
+  const M={
+    eggs:`<ellipse cx="-55" cy="-10" rx="77" ry="62"/><ellipse cx="60" cy="25" rx="77" ry="62"/><circle cx="-55" cy="-10" r="22" class="f"/><circle cx="60" cy="25" r="22" class="f"/>`,
+    stack:[0,1,2,3].map(i=>`<ellipse cx="0" cy="${60-i*38}" rx="130" ry="42"/>`).join('')+`<rect x="-30" y="-110" width="60" height="36"/><path d="M-60 -60C-80 -10 -40 10 -70 50"/>`,
+    bun:`<path d="M-140 -20C-140 -130 140 -130 140 -20Z"/><path d="M-155 10L-116 24L-78 10L-39 24L0 10L39 24L78 10L116 24L155 10"/><rect x="-145" y="40" width="290" height="34"/><path d="M-140 100L140 100C140 140 -140 140 -140 100"/><circle cx="-70" cy="-80" r="5" class="f"/><circle cx="-10" cy="-80" r="5" class="f"/><circle cx="50" cy="-80" r="5" class="f"/>`,
+    wrap:`<path d="M-40 130L-120 -90C-60 -140 60 -140 120 -90L40 130Z"/><path d="M-120 -90C-60 -50 60 -50 120 -90"/><circle cx="-60" cy="-95" r="10"/><circle cx="0" cy="-95" r="10"/><circle cx="60" cy="-95" r="10"/>`,
+    fries:`<path d="M-110 -20L-80 130L80 130L110 -20Z"/><path d="M-90 -20L-102 -130M-60 -20L-60 -100M-30 -20L-18 -130M0 -20L-12 -100M30 -20L30 -130M60 -20L72 -100M90 -20L78 -130"/>`,
+    pasta:`<path d="M-150 0C-150 150 150 150 150 0Z"/>`+[0,1,2,3,4].map(i=>{const x=-80+i*40;return `<path d="M${x-24} -25A24 24 0 0 1 ${x+24} -25"/>`}).join('')+`<path d="M60 -140L20 -20"/>`,
+    fish:`<path d="M-140 0C-60 -90 60 -90 100 0C60 90 -60 90 -140 0Z"/><path d="M100 0L160 -55L160 55Z"/><circle cx="-80" cy="-10" r="9" class="f"/>`,
+    drumstick:`<g transform="rotate(-34)"><path d="M-20 40C-150 60 -150 -110 0 -110C150 -110 150 60 20 40L14 120L-14 120Z"/><circle cx="-22" cy="135" r="20"/><circle cx="22" cy="135" r="20"/></g>`,
+    cloche:`<path d="M-160 60C-160 -140 160 -140 160 60"/><path d="M-190 70L190 70"/><circle cx="0" cy="-110" r="16"/><path d="M-100 -10C-90 -60 -50 -80 -20 -85"/>`,
+    cup:`<path d="M-120 -40L120 -40L100 110C95 140 -95 140 -100 110Z"/><path d="M120 -10C190 -10 190 80 110 80"/><path d="M-50 -80C-70 -110 -30 -130 -50 -160M10 -80C-10 -110 30 -130 10 -160"/>`,
+    cutlery:`<path d="M-70 -150L-70 150M-95 -150L-95 -70C-95 -45 -45 -45 -45 -70L-45 -150M70 150L70 -150C120 -110 120 -20 70 -10"/>`
+  };
+  function pick(n){n=n.toLowerCase();
+    for(const [k,v] of [["egg","eggs"],["pancake","stack"],["french toast","stack"],["burger","bun"],["sandwich","bun"],["blt","bun"],
+      ["burrito","wrap"],["wrap","wrap"],["shawarma","wrap"],["fries","fries"],["tortellini","pasta"],["pie","pasta"],
+      ["tilapia","fish"],["haddock","fish"],["chicken","drumstick"],["pork","drumstick"]]) if(n.includes(k)) return v;
+    return "cloche";}
+  const STYLE=`fill="none" stroke="#C9A227" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"`;
+  function icon(kind,scale){return `<g ${STYLE} transform="scale(${scale||1})">${M[kind].replace(/class="f"/g,'fill="#C9A227" stroke="none"')}</g>`;}
+  function smallIcon(kind){return `<svg viewBox="-200 -200 400 400"><circle r="190" fill="#0B1F3A" stroke="#C9A227" stroke-width="10"/>${icon(kind,.8)}</svg>`;}
+
+  // background pattern
+  (function(){const kinds=Object.keys(M);let s='';let i=0;
+    for(let y=60;y<1500;y+=220)for(let x=(y/220%2)*130+60;x<2400;x+=260){
+      s+=`<g transform="translate(${x},${y}) rotate(${(i*37)%60-30}) scale(.32)">${icon(kinds[i%kinds.length])}</g>`;i++;}
+    document.getElementById('pattern').innerHTML=s.replace(/#C9A227/g,'#fff');})();
+
+  // ---------- data ----------
+  const DAYS=["mon","tue","wed","thu","fri"], DAYN=["Monday","Tuesday","Wednesday","Thursday","Friday"];
+  const SAMPLE={breakfast:{meal:"Breakfast",week:"Week 5",served:"",mon_main:"Scrambled eggs and bacon",mon_sides:"Toast, home fries, fresh fruit"},
+    lunch:{meal:"Lunch",week:"Week 5",served:"",mon_main:"Chicken bacon ranch wrap (Halal)",mon_sides:"Grilled chicken, lettuce, bacon"},
+    dinner:{meal:"Dinner",week:"Week 5",served:"",mon_main:"Baked tortellini with stuffed chicken parm",mon_sides:"Garlic bread, Caesar salad"}};
+  const qs=new URLSearchParams(location.search);
+  const FEED=qs.get('feed')||'opc_menu.xml';
+  function mealNow(){const d=new Date(),m=d.getHours()*60+d.getMinutes();return m<630?'breakfast':m<900?'lunch':'dinner';}
+  function wantedMeal(){return (qs.get('meal')||mealNow()).toLowerCase();}
+  let data=null;
+
+  async function load(){
+    try{
+      const r=await fetch(FEED+(FEED.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store'});
+      if(!r.ok) throw 0;
+      const doc=new DOMParser().parseFromString(await r.text(),'application/xml');
+      const out={};
+      [...doc.querySelectorAll('item')].forEach(it=>{const o={};[...it.children].forEach(c=>o[c.tagName]=c.textContent.trim());
+        if(o.meal) out[o.meal.toLowerCase()]=o;});
+      if(Object.keys(out).length) data=out;
+    }catch(e){ if(!data) data=SAMPLE; }
+    render();
+  }
+
+  function esc(s){return (s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
+  function halalInfo(dish){
+    const opts=dish.split('/').map(s=>s.trim()).filter(Boolean);
+    const h=opts.map(o=>/\(halal\)/i.test(o));
+    const all=h.length&&h.every(Boolean);
+    const name= (all||!h.some(Boolean)) ? dish.replace(/\s*\(halal\)/ig,'') : dish;
+    return {all,some:h.some(Boolean),name:name.trim()};
+  }
+  function fitText(el,max,min,maxH){let s=max;el.style.fontSize=s+'px';while(el.scrollHeight>maxH&&s>min){s-=2;el.style.fontSize=s+'px';}}
+
+  let lastKey='';
+  function render(){
+    const meal=wantedMeal(); const d=(data&&data[meal])||(data&&Object.values(data)[0]);
+    if(!d) return;
+    const now=new Date(); const wd=now.getDay(); // 0 Sun..6 Sat
+    const todayIdx=(wd>=1&&wd<=5)?wd-1:-1;
+    const featIdx=todayIdx>=0?todayIdx:0;
+    const key=meal+JSON.stringify(d)+todayIdx; if(key===lastKey) return; lastKey=key;
+
+    document.getElementById('title').textContent=d.meal||meal;
+    document.getElementById('mealicon').innerHTML=icon(meal==='breakfast'?'cup':meal==='dinner'?'cloche':'cutlery',.9);
+    document.getElementById('wk').textContent=(d.week||'').toUpperCase();
+
+    // feature
+    const fm=d[DAYS[featIdx]+'_main']||'', fs=d[DAYS[featIdx]+'_sides']||'';
+    const hi=halalInfo(fm);
+    document.getElementById('fbadge').textContent= todayIdx>=0 ? "TODAY'S "+(d.meal||meal).toUpperCase() : "COMING MONDAY";
+    document.getElementById('fday').textContent=DAYN[featIdx].toUpperCase();
+    const fn=document.getElementById('fname'); fn.textContent=hi.name||'Menu coming soon'; fitText(fn,68,40,250);
+    const fsd=document.getElementById('fsides'); fsd.textContent=fs.replace(/;/g,' ·'); fitText(fsd,32,22,130);
+    document.getElementById('fhalal').style.display=hi.all?'':'none';
+    document.getElementById('plate').innerHTML=
+      `<g class="ring"><circle cx="150" cy="150" r="140" fill="none" stroke="#C9A227" stroke-width="3" stroke-dasharray="6 10"/></g>
+       <circle cx="150" cy="150" r="120" fill="rgba(255,255,255,.06)" stroke="#C9A227" stroke-width="4"/>
+       <g transform="translate(150,158) scale(.55)">${icon(pick(fm))}</g>
+       <g class="steam" transform="translate(150,20)"><path d="M-30 40C-45 20 -15 5 -30 -15"/><path d="M0 40C-15 20 15 5 0 -15"/><path d="M30 40C15 20 45 5 30 -15"/></g>`;
+
+    // week list
+    const wk=document.getElementById('week');
+    wk.querySelectorAll('.day').forEach(n=>n.remove());
+    DAYS.forEach((k,i)=>{
+      const m=d[k+'_main']||'', s=(d[k+'_sides']||'').replace(/;/g,' ·'), h=halalInfo(m);
+      const el=document.createElement('div');
+      el.className='day'+(i===todayIdx?' today':'')+(todayIdx>=0&&i<todayIdx?' past':'');
+      el.style.animationDelay=(0.15+i*0.12)+'s';
+      el.innerHTML=`<div class="dn">${DAYN[i].slice(0,3).toUpperCase()}</div>${smallIcon(pick(m))}
+        <div class="txt"><div class="m">${esc(h.name)||'—'}</div><div class="s">${esc(s)}</div></div>${h.all?'<div class="h">HALAL</div>':''}`;
+      wk.appendChild(el);
+    });
+
+    // ticker
+    const msgs=["Halal options are marked","Menu subject to change"];
+    if(d.served) msgs.unshift("Served "+d.served);
+    msgs.push("Enjoy your meal");
+    const t=msgs.map(x=>`<span><i>✦</i>&nbsp;&nbsp;${esc(x)}</span>`).join('');
+    document.getElementById('tick').innerHTML=t+t;
+  }
+
+  function clock(){const n=new Date();
+    document.getElementById('clock').textContent=n.toLocaleTimeString([], {hour:'numeric',minute:'2-digit'});
+    document.getElementById('date').textContent=n.toLocaleDateString([], {weekday:'long',month:'long',day:'numeric'});}
+  clock(); setInterval(clock,10000);
+  load(); setInterval(load,5*60*1000);
+  setInterval(render,60*1000); // day / meal changes
+})();
+</script>
+</body>
+</html>
