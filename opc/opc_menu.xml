@@ -1,52 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <items>
-  <!-- OPC cafeteria menu feed. Record 1 = Breakfast, 2 = Lunch, 3 = Dinner. Published by the OPC Signage Uploader from the Excel menu. -->
+  <!-- OPC cafeteria menu feed. Record 1 = Breakfast, 2 = Lunch, 3 = Dinner. promo = tagline on the special; <day>_main = special of the day (second choice after "/" is listed with the other dishes); <day>_others and daily = other dishes, separated by ";" as "Name — description". Published by the OPC Signage Editor. -->
   <item>
     <meal>Breakfast</meal>
     <week>Week 5</week>
     <served />
+    <promo>Fresh off the griddle</promo>
     <mon_main>Hotdogs &amp; Sausages</mon_main>
     <mon_sides>Fries &amp; Eggs</mon_sides>
+    <mon_others />
     <tue_main>Pancakes with maple syrup</tue_main>
     <tue_sides>Sausage, yogurt, fresh fruit</tue_sides>
+    <tue_others />
     <wed_main>Breakfast sandwich</wed_main>
     <wed_sides>Egg, cheese and turkey bacon on an English muffin</wed_sides>
+    <wed_others />
     <thu_main>French toast</thu_main>
     <thu_sides>Bacon, fresh fruit</thu_sides>
+    <thu_others />
     <fri_main>Breakfast burrito</fri_main>
     <fri_sides>Eggs, peppers, cheese, salsa</fri_sides>
-    <updated>2026-12-21 21:06</updated>
+    <fri_others />
+    <daily>Oatmeal bar — brown sugar, raisins, berries; Yogurt parfait — granola and fruit; Fresh fruit cup; Toast &amp; bagels — butter, jam, cream cheese; Coffee &amp; tea — freshly brewed</daily>
+    <updated>2026-12-22 10:35</updated>
   </item>
   <item>
     <meal>Lunch</meal>
     <week>Week 5</week>
     <served />
+    <promo>Chef's pick for lunch</promo>
     <mon_main>Chicken bacon ranch wrap (Halal)</mon_main>
     <mon_sides>Grilled chicken, lettuce, bacon, crispy onion, ranch; poutine with gravy and cheese curds</mon_sides>
+    <mon_others />
     <tue_main>Loaded Mexi fries (Halal)</tue_main>
     <tue_sides>Fries, chili, cheese sauce, sour cream, diced tomato and onion, scallions</tue_sides>
+    <tue_others />
     <wed_main>Chicken BLT</wed_main>
     <wed_sides>Seasoned chicken breast, bacon, lettuce and cheese on a bun; fries</wed_sides>
+    <wed_others />
     <thu_main>Chicken shawarma (Halal)</thu_main>
     <thu_sides>Pita, hummus, pickled turnip, diced cucumber; fries</thu_sides>
+    <thu_others />
     <fri_main>Burgers (Halal)</fri_main>
     <fri_sides>All-beef burger, lettuce, tomato, cheese; fries</fri_sides>
-    <updated>2026-12-21 21:06</updated>
+    <fri_others />
+    <daily>Soup of the day; Salad bar — build your own; Deli sandwich — made to order</daily>
+    <updated>2026-12-22 10:35</updated>
   </item>
   <item>
     <meal>Dinner</meal>
     <week>Week 5</week>
     <served />
+    <promo>Tonight's chef feature</promo>
     <mon_main>Baked tortellini with stuffed chicken parm</mon_main>
     <mon_sides>Garlic bread, Caesar salad</mon_sides>
+    <mon_others />
     <tue_main>Marinated pork loin / Chicken scaloppini with sauce</tue_main>
     <tue_sides>Scalloped potatoes, vegetables</tue_sides>
+    <tue_others />
     <wed_main>Shepherd's pie (Halal) / Tilapia (Halal)</wed_main>
     <wed_sides>Mashed potatoes, gravy, vegetables, dinner roll</wed_sides>
+    <wed_others />
     <thu_main>Apple rosemary spiced bone-in chicken breast / Fried haddock (Halal)</thu_main>
     <thu_sides>Minis, vegetables</thu_sides>
+    <thu_others />
     <fri_main>Chef's Choice</fri_main>
     <fri_sides />
-    <updated>2026-12-21 21:06</updated>
+    <fri_others />
+    <daily>Soup of the day; Salad bar — build your own; Dessert of the day</daily>
+    <updated>2026-12-22 10:35</updated>
   </item>
 </items>
