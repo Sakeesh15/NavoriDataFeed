@@ -29,7 +29,7 @@
      "special": "Breakfast sandwich",
      "desc": "Egg, cheese and turkey bacon on an English muffin",
      "halal": false,
-     "photo": "",
+     "photo": "breakfast_breakfast-sandwich_my0c28he.jpg",
      "others": []
     },
     "thu": {
@@ -186,7 +186,7 @@
      "special": "Shepherd's pie",
      "desc": "Mashed potatoes, gravy, vegetables, dinner roll",
      "halal": true,
-     "photo": "",
+     "photo": "dinner_shepherd-s-pie_my0c2lf9.jpg",
      "others": [
       {
        "name": "Tilapia",
@@ -252,5 +252,5 @@
    ]
   }
  },
- "updated": "2026-12-23 16:03"
+ "updated": "2026-12-23 16:14"
 }
