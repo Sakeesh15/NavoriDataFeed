@@ -101,10 +101,10 @@
      "others": []
     },
     "wed": {
-     "special": "Protein King Burger",
-     "desc": "Seasoned Beef Patty, bacon, lettuce and cheese on a bun · fries",
-     "halal": false,
-     "photo": "lunch_chicken-blt_my0bnzd3.jpg",
+     "special": "Protein Pancake",
+     "desc": "Protein embedded ingredient, blueberries, lettuce and cheese on a bun · fries",
+     "halal": true,
+     "photo": "lunch_protein-king-burger_my0h6kee.jpg",
      "others": []
     },
     "thu": {
@@ -252,5 +252,5 @@
    ]
   }
  },
- "updated": "2026-12-23 18:28"
+ "updated": "2026-12-23 18:38"
 }
