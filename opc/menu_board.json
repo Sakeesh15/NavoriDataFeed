@@ -143,7 +143,7 @@
     },
     {
      "name": "Fresh fruit cup",
-     "desc": "",
+     "desc": "Pick your fruits, mix it up all for $6.99",
      "halal": false,
      "photo": ""
     },
@@ -252,5 +252,5 @@
    ]
   }
  },
- "updated": "2026-12-23 16:19"
+ "updated": "2026-12-23 16:22"
 }
