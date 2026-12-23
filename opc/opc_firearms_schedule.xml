@@ -1,42 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <items>
-  <!-- OPC Firearms weekly schedule, Week 12 (21 Dec – 25 Dec 2026). Record 1 = day of each slot, 2 = session, 3 = class, then one record per instructor. s01-s20 = class slots in order. Codes kept as in the department schedule. Published by the OPC Signage Editor. -->
+  <!-- OPC Firearms weekly schedule, Week 14 (4 Jan – 8 Jan 2027). Record 1 = day of each slot, 2 = session, 3 = class, then one record per instructor. s01-s20 = class slots in order. Codes kept as in the department schedule. Published by the OPC Signage Editor. -->
   <item>
     <row_type>days</row_type>
     <name>DAY</name>
-    <s01>Monday 21</s01>
-    <s02>Monday 21</s02>
-    <s03>Monday 21</s03>
-    <s04>Monday 21</s04>
-    <s05>Tuesday 22</s05>
-    <s06>Tuesday 22</s06>
-    <s07>Tuesday 22</s07>
-    <s08>Tuesday 22</s08>
-    <s09>Wednesday 23</s09>
-    <s10>Wednesday 23</s10>
-    <s11>Wednesday 23</s11>
-    <s12>Wednesday 23</s12>
-    <s13>Thursday 24</s13>
-    <s14>Thursday 24</s14>
-    <s15>Thursday 24</s15>
-    <s16>Thursday 24</s16>
-    <s17>Friday 25</s17>
-    <s18>Friday 25</s18>
-    <s19>Friday 25</s19>
-    <s20>Friday 25</s20>
+    <s01>Monday 4</s01>
+    <s02>Monday 4</s02>
+    <s03>Monday 4</s03>
+    <s04>Monday 4</s04>
+    <s05>Tuesday 5</s05>
+    <s06>Tuesday 5</s06>
+    <s07>Tuesday 5</s07>
+    <s08>Tuesday 5</s08>
+    <s09>Wednesday 6</s09>
+    <s10>Wednesday 6</s10>
+    <s11>Wednesday 6</s11>
+    <s12>Wednesday 6</s12>
+    <s13>Thursday 7</s13>
+    <s14>Thursday 7</s14>
+    <s15>Thursday 7</s15>
+    <s16>Thursday 7</s16>
+    <s17>Friday 8</s17>
+    <s18>Friday 8</s18>
+    <s19>Friday 8</s19>
+    <s20>Friday 8</s20>
   </item>
   <item>
     <row_type>session</row_type>
     <name>Session</name>
-    <s01>14</s01>
-    <s02>14</s02>
-    <s03>14</s03>
-    <s04>14</s04>
-    <s05>14</s05>
-    <s06>14</s06>
-    <s07>14</s07>
-    <s08>14</s08>
-    <s09>14</s09>
+    <s01>15</s01>
+    <s02>15</s02>
+    <s03>15</s03>
+    <s04>15</s04>
+    <s05>15</s05>
+    <s06>15</s06>
+    <s07>15</s07>
+    <s08>15</s08>
+    <s09>15</s09>
     <s10>15</s10>
     <s11>15</s11>
     <s12>15</s12>
@@ -52,95 +52,95 @@
   <item>
     <row_type>class</row_type>
     <name>Class</name>
-    <s01>39</s01>
-    <s02>38</s02>
-    <s03>37</s03>
-    <s04>32</s04>
-    <s05>36</s05>
-    <s06>34</s06>
-    <s07>35</s07>
-    <s08>33</s08>
-    <s09>31</s09>
-    <s10>33</s10>
-    <s11>40</s11>
-    <s12>39</s12>
-    <s13>38</s13>
-    <s14>37</s14>
-    <s15>35</s15>
-    <s16>36</s16>
-    <s17>34</s17>
-    <s18>31</s18>
+    <s01>36</s01>
+    <s02>34</s02>
+    <s03>35</s03>
+    <s04>33</s04>
+    <s05>31</s05>
+    <s06>33</s06>
+    <s07>40</s07>
+    <s08>39</s08>
+    <s09>38</s09>
+    <s10>37</s10>
+    <s11>35</s11>
+    <s12>36</s12>
+    <s13>34</s13>
+    <s14>31</s14>
+    <s15>32</s15>
+    <s16>39</s16>
+    <s17>38</s17>
+    <s18>37</s18>
     <s19>32</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>LIEW</name>
-    <s01>I</s01>
+    <s01 />
     <s02 />
     <s03 />
-    <s04>P2</s04>
+    <s04 />
     <s05 />
-    <s06 />
-    <s07 />
+    <s06>P2</s06>
+    <s07>I</s07>
     <s08 />
-    <s09 />
-    <s10>P2</s10>
-    <s11>I</s11>
-    <s12 />
-    <s13>X</s13>
-    <s14>X</s14>
-    <s15>X</s15>
-    <s16>X</s16>
-    <s17>P2</s17>
+    <s09>X</s09>
+    <s10>X</s10>
+    <s11>X</s11>
+    <s12>X</s12>
+    <s13>P2</s13>
+    <s14 />
+    <s15>O</s15>
+    <s16>I</s16>
+    <s17 />
     <s18 />
-    <s19>O</s19>
+    <s19>P2</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>WHITTLE</name>
-    <s01>X</s01>
-    <s02>I</s02>
-    <s03>I</s03>
-    <s04>I</s04>
+    <s01>O</s01>
+    <s02>X</s02>
+    <s03>P2</s03>
+    <s04>O</s04>
     <s05>O</s05>
     <s06>X</s06>
-    <s07>P2</s07>
-    <s08>O</s08>
-    <s09>O</s09>
-    <s10>X</s10>
-    <s11>O</s11>
+    <s07>O</s07>
+    <s08>I</s08>
+    <s09>I</s09>
+    <s10>I</s10>
+    <s11>X</s11>
     <s12>I</s12>
-    <s13>I</s13>
-    <s14>I</s14>
+    <s13>O</s13>
+    <s14>P1</s14>
     <s15>X</s15>
-    <s16>I</s16>
-    <s17>O</s17>
-    <s18>P1</s18>
-    <s19>X</s19>
+    <s16>X</s16>
+    <s17>I</s17>
+    <s18>I</s18>
+    <s19>I</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>REYNOLDS</name>
     <s01 />
-    <s02>O</s02>
+    <s02 />
     <s03 />
     <s04>I</s04>
     <s05 />
-    <s06 />
+    <s06>P1</s06>
     <s07 />
-    <s08>I</s08>
-    <s09 />
-    <s10>P1</s10>
-    <s11 />
-    <s12 />
-    <s13>O</s13>
-    <s14>O</s14>
-    <s15>O</s15>
-    <s16>O</s16>
-    <s17 />
+    <s08 />
+    <s09>O</s09>
+    <s10>O</s10>
+    <s11>O</s11>
+    <s12>O</s12>
+    <s13 />
+    <s14 />
+    <s15>I</s15>
+    <s16 />
+    <s17>O</s17>
     <s18 />
     <s19>I</s19>
     <s20>SR</s20>
@@ -148,217 +148,217 @@
   <item>
     <row_type>instructor</row_type>
     <name>GOSSE</name>
-    <s01>P1</s01>
+    <s01>I</s01>
     <s02>I</s02>
     <s03>I</s03>
-    <s04>X</s04>
+    <s04>P1</s04>
     <s05>I</s05>
-    <s06>I</s06>
-    <s07>I</s07>
-    <s08>P1</s08>
+    <s06>X</s06>
+    <s07>P2</s07>
+    <s08>I</s08>
     <s09>I</s09>
     <s10>X</s10>
-    <s11>P2</s11>
+    <s11>I</s11>
     <s12>I</s12>
     <s13>I</s13>
     <s14>X</s14>
-    <s15>I</s15>
-    <s16>I</s16>
+    <s15>P2</s15>
+    <s16>P1</s16>
     <s17>I</s17>
-    <s18>X</s18>
-    <s19>P2</s19>
+    <s18>I</s18>
+    <s19>X</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>HANRIEDER</name>
-    <s01>RS</s01>
-    <s02>P1</s02>
-    <s03>X</s03>
-    <s04>I</s04>
-    <s05>I</s05>
-    <s06>RS</s06>
-    <s07>I</s07>
-    <s08>X</s08>
-    <s09>P1</s09>
-    <s10>X</s10>
+    <s01>I</s01>
+    <s02>RS</s02>
+    <s03>I</s03>
+    <s04>X</s04>
+    <s05>P1</s05>
+    <s06>X</s06>
+    <s07>RS</s07>
+    <s08>P2</s08>
+    <s09>X</s09>
+    <s10>I</s10>
     <s11>RS</s11>
-    <s12>P2</s12>
+    <s12>I</s12>
     <s13>X</s13>
     <s14>I</s14>
     <s15>RS</s15>
-    <s16>I</s16>
-    <s17>X</s17>
-    <s18>I</s18>
-    <s19>RS</s19>
+    <s16>RS</s16>
+    <s17>P1</s17>
+    <s18>X</s18>
+    <s19>I</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>THUSS</name>
     <s01>I</s01>
-    <s02>RS</s02>
-    <s03>P1</s03>
+    <s02>I</s02>
+    <s03>RS</s03>
     <s04>X</s04>
-    <s05>I</s05>
+    <s05>RS</s05>
     <s06>I</s06>
-    <s07>RS</s07>
-    <s08>X</s08>
-    <s09>RS</s09>
+    <s07>X</s07>
+    <s08>I</s08>
+    <s09>P2</s09>
     <s10>I</s10>
     <s11>X</s11>
-    <s12>I</s12>
-    <s13>P2</s13>
-    <s14>I</s14>
-    <s15>X</s15>
-    <s16>RS</s16>
-    <s17>I</s17>
-    <s18>RS</s18>
-    <s19>I</s19>
+    <s12>RS</s12>
+    <s13>I</s13>
+    <s14>RS</s14>
+    <s15>I</s15>
+    <s16>I</s16>
+    <s17>RS</s17>
+    <s18>P1</s18>
+    <s19>X</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>LEGG</name>
-    <s01>X</s01>
-    <s02>I</s02>
-    <s03>RS</s03>
-    <s04>P1</s04>
-    <s05>RS</s05>
-    <s06>X</s06>
+    <s01>RS</s01>
+    <s02>X</s02>
+    <s03>I</s03>
+    <s04>I</s04>
+    <s05>X</s05>
+    <s06>I</s06>
     <s07>I</s07>
-    <s08>I</s08>
-    <s09>X</s09>
-    <s10>I</s10>
+    <s08>RS</s08>
+    <s09>I</s09>
+    <s10>P2</s10>
     <s11>I</s11>
-    <s12>RS</s12>
+    <s12>X</s12>
     <s13>I</s13>
-    <s14>P2</s14>
+    <s14>I</s14>
     <s15>I</s15>
     <s16>X</s16>
     <s17>I</s17>
-    <s18>I</s18>
-    <s19>I</s19>
+    <s18>RS</s18>
+    <s19>P1</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>STEVENSON</name>
-    <s01>I</s01>
-    <s02>X</s02>
-    <s03>I</s03>
-    <s04>RS</s04>
-    <s05>P1</s05>
-    <s06>I</s06>
+    <s01>P1</s01>
+    <s02>I</s02>
+    <s03>X</s03>
+    <s04>I</s04>
+    <s05>I</s05>
+    <s06>RS</s06>
     <s07>X</s07>
     <s08>I</s08>
     <s09>I</s09>
     <s10>RS</s10>
-    <s11>X</s11>
-    <s12>I</s12>
-    <s13>I</s13>
-    <s14>RS</s14>
-    <s15>P2</s15>
-    <s16>X</s16>
+    <s11>P2</s11>
+    <s12>X</s12>
+    <s13>X</s13>
+    <s14>I</s14>
+    <s15>I</s15>
+    <s16>I</s16>
     <s17>X</s17>
     <s18>I</s18>
-    <s19>I</s19>
+    <s19>RS</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>RYAN</name>
-    <s01>X</s01>
-    <s02>X</s02>
-    <s03>X</s03>
-    <s04>X</s04>
+    <s01>I</s01>
+    <s02>P1</s02>
+    <s03>I</s03>
+    <s04>I</s04>
     <s05>I</s05>
-    <s06>P1</s06>
+    <s06>I</s06>
     <s07>I</s07>
-    <s08>I</s08>
-    <s09>I</s09>
-    <s10>I</s10>
+    <s08>X</s08>
+    <s09>RS</s09>
+    <s10>X</s10>
     <s11>I</s11>
-    <s12>X</s12>
+    <s12>P2</s12>
     <s13>RS</s13>
-    <s14>X</s14>
-    <s15>I</s15>
-    <s16>P2</s16>
-    <s17>RS</s17>
-    <s18>I</s18>
+    <s14>I</s14>
+    <s15>X</s15>
+    <s16>X</s16>
+    <s17>X</s17>
+    <s18>X</s18>
     <s19>X</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>LYNCH</name>
-    <s01>I</s01>
+    <s01>X</s01>
     <s02>I</s02>
-    <s03>I</s03>
-    <s04>I</s04>
-    <s05>X</s05>
+    <s03>P1</s03>
+    <s04>RS</s04>
+    <s05>I</s05>
     <s06>I</s06>
-    <s07>P1</s07>
-    <s08>RS</s08>
-    <s09>I</s09>
+    <s07>I</s07>
+    <s08>X</s08>
+    <s09>X</s09>
     <s10>I</s10>
     <s11>I</s11>
-    <s12>X</s12>
-    <s13>X</s13>
-    <s14>I</s14>
-    <s15>I</s15>
+    <s12>I</s12>
+    <s13>I</s13>
+    <s14>P2</s14>
+    <s15>X</s15>
     <s16>I</s16>
     <s17>I</s17>
-    <s18>P2</s18>
-    <s19>X</s19>
+    <s18>I</s18>
+    <s19>I</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>FRYE</name>
-    <s01>P2</s01>
+    <s01>O</s01>
     <s02>O</s02>
-    <s03>O</s03>
-    <s04>X</s04>
-    <s05>O</s05>
-    <s06>O</s06>
-    <s07>X</s07>
-    <s08>RS</s08>
-    <s09>RS</s09>
-    <s10>X</s10>
-    <s11>P1</s11>
-    <s12>O</s12>
-    <s13>O</s13>
+    <s03>X</s03>
+    <s04>RS</s04>
+    <s05>RS</s05>
+    <s06>X</s06>
+    <s07>P1</s07>
+    <s08>O</s08>
+    <s09>O</s09>
+    <s10>O</s10>
+    <s11>X</s11>
+    <s12>X</s12>
+    <s13>X</s13>
     <s14>O</s14>
-    <s15>X</s15>
-    <s16>X</s16>
-    <s17>X</s17>
+    <s15>P1</s15>
+    <s16>P2</s16>
+    <s17>O</s17>
     <s18>O</s18>
-    <s19>P1</s19>
+    <s19>X</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>HINDLEY</name>
-    <s01>RS</s01>
-    <s02>P2</s02>
-    <s03>X</s03>
-    <s04>O</s04>
+    <s01>O</s01>
+    <s02>O</s02>
+    <s03>RS</s03>
+    <s04>X</s04>
     <s05>O</s05>
-    <s06>O</s06>
-    <s07>RS</s07>
-    <s08>X</s08>
-    <s09>O</s09>
-    <s10>X</s10>
+    <s06>X</s06>
+    <s07>O</s07>
+    <s08>P1</s08>
+    <s09>RS</s09>
+    <s10>O</s10>
     <s11>O</s11>
-    <s12>P1</s12>
-    <s13>RS</s13>
+    <s12>X</s12>
+    <s13>P1</s13>
     <s14>O</s14>
-    <s15>O</s15>
-    <s16>X</s16>
-    <s17>P1</s17>
-    <s18>O</s18>
-    <s19>RS</s19>
+    <s15>RS</s15>
+    <s16>RS</s16>
+    <s17>P2</s17>
+    <s18>X</s18>
+    <s19>O</s19>
     <s20>SR</s20>
   </item>
   <item>
@@ -366,119 +366,119 @@
     <name>LACEY</name>
     <s01>X</s01>
     <s02>O</s02>
-    <s03>P2</s03>
+    <s03>O</s03>
     <s04>O</s04>
-    <s05>X</s05>
-    <s06>O</s06>
-    <s07>O</s07>
+    <s05>O</s05>
+    <s06>RS</s06>
+    <s07>X</s07>
     <s08>O</s08>
-    <s09>O</s09>
-    <s10>RS</s10>
-    <s11>X</s11>
-    <s12>O</s12>
-    <s13>P1</s13>
+    <s09>P1</s09>
+    <s10>X</s10>
+    <s11>O</s11>
+    <s12>RS</s12>
+    <s13>O</s13>
     <s14>X</s14>
     <s15>O</s15>
-    <s16>RS</s16>
+    <s16>X</s16>
     <s17>O</s17>
-    <s18>X</s18>
+    <s18>P2</s18>
     <s19>O</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>FAST</name>
-    <s01>O</s01>
-    <s02>O</s02>
-    <s03>RS</s03>
-    <s04>X</s04>
-    <s05>P2</s05>
-    <s06>X</s06>
-    <s07>O</s07>
+    <s01>P2</s01>
+    <s02>X</s02>
+    <s03>O</s03>
+    <s04>O</s04>
+    <s05>X</s05>
+    <s06>O</s06>
+    <s07>RS</s07>
     <s08>O</s08>
-    <s09>X</s09>
-    <s10>O</s10>
-    <s11>RS</s11>
+    <s09>O</s09>
+    <s10>P1</s10>
+    <s11>X</s11>
     <s12>O</s12>
-    <s13>O</s13>
-    <s14>P1</s14>
-    <s15>X</s15>
+    <s13>RS</s13>
+    <s14>O</s14>
+    <s15>O</s15>
     <s16>O</s16>
-    <s17>RS</s17>
-    <s18>O</s18>
-    <s19>O</s19>
+    <s17>O</s17>
+    <s18>RS</s18>
+    <s19>X</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>KIRK</name>
     <s01>O</s01>
-    <s02>X</s02>
-    <s03>O</s03>
-    <s04>RS</s04>
+    <s02>RS</s02>
+    <s03>X</s03>
+    <s04>P2</s04>
     <s05>O</s05>
-    <s06>RS</s06>
-    <s07>X</s07>
-    <s08>P2</s08>
+    <s06>O</s06>
+    <s07>O</s07>
+    <s08>X</s08>
     <s09>O</s09>
-    <s10>O</s10>
-    <s11>O</s11>
-    <s12>X</s12>
+    <s10>X</s10>
+    <s11>P1</s11>
+    <s12>O</s12>
     <s13>O</s13>
-    <s14>X</s14>
-    <s15>P1</s15>
+    <s14>RS</s14>
+    <s15>O</s15>
     <s16>O</s16>
-    <s17>O</s17>
-    <s18>RS</s18>
-    <s19>O</s19>
+    <s17>X</s17>
+    <s18>O</s18>
+    <s19>RS</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>BARRETT</name>
-    <s01>O</s01>
-    <s02>X</s02>
+    <s01>RS</s01>
+    <s02>P2</s02>
     <s03>O</s03>
-    <s04>O</s04>
-    <s05>RS</s05>
-    <s06>P2</s06>
+    <s04>X</s04>
+    <s05>X</s05>
+    <s06>O</s06>
     <s07>O</s07>
-    <s08>X</s08>
+    <s08>RS</s08>
     <s09>X</s09>
-    <s10>O</s10>
+    <s10>RS</s10>
     <s11>O</s11>
-    <s12>RS</s12>
-    <s13>X</s13>
-    <s14>RS</s14>
-    <s15>O</s15>
-    <s16>P1</s16>
-    <s17>O</s17>
+    <s12>P1</s12>
+    <s13>O</s13>
+    <s14>O</s14>
+    <s15>X</s15>
+    <s16>O</s16>
+    <s17>X</s17>
     <s18>O</s18>
-    <s19>X</s19>
+    <s19>O</s19>
     <s20>SR</s20>
   </item>
   <item>
     <row_type>instructor</row_type>
     <name>STEWART</name>
-    <s01>O</s01>
-    <s02>RS</s02>
+    <s01>X</s01>
+    <s02>O</s02>
     <s03>O</s03>
     <s04>O</s04>
-    <s05>X</s05>
+    <s05>P2</s05>
     <s06>O</s06>
-    <s07>O</s07>
+    <s07>X</s07>
     <s08>O</s08>
-    <s09>P2</s09>
+    <s09>X</s09>
     <s10>O</s10>
-    <s11>X</s11>
+    <s11>RS</s11>
     <s12>O</s12>
     <s13>X</s13>
-    <s14>O</s14>
-    <s15>RS</s15>
+    <s14>X</s14>
+    <s15>X</s15>
     <s16>O</s16>
-    <s17>X</s17>
-    <s18>X</s18>
-    <s19>X</s19>
+    <s17>RS</s17>
+    <s18>O</s18>
+    <s19>O</s19>
     <s20>SR</s20>
   </item>
 </items>
