@@ -127,13 +127,13 @@
      "name": "Soup of the day",
      "desc": "",
      "halal": false,
-     "photo": ""
+     "photo": "lunch_soup-of-the-day_my0c7q20.jpg"
     },
     {
      "name": "Salad bar",
      "desc": "build your own",
      "halal": false,
-     "photo": ""
+     "photo": "lunch_salad-bar_my0c7wrk.jpg"
     },
     {
      "name": "Deli sandwich",
@@ -252,5 +252,5 @@
    ]
   }
  },
- "updated": "2026-12-23 16:14"
+ "updated": "2026-12-23 16:19"
 }
