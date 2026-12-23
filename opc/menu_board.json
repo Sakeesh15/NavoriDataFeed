@@ -1,0 +1,256 @@
+{
+ "ticker": [
+  "Halal options are marked",
+  "Menu subject to change",
+  "Enjoy your meal"
+ ],
+ "meals": {
+  "breakfast": {
+   "title": "Breakfast",
+   "tagline": "Fresh off the griddle",
+   "week": "Week 5",
+   "served": "",
+   "days": {
+    "mon": {
+     "special": "Hotdogs and Sausages",
+     "desc": "Fries and Eggs",
+     "halal": false,
+     "photo": "",
+     "others": []
+    },
+    "tue": {
+     "special": "Pancakes with maple syrup",
+     "desc": "Sausage, yogurt, fresh fruit",
+     "halal": false,
+     "photo": "",
+     "others": []
+    },
+    "wed": {
+     "special": "Breakfast sandwich",
+     "desc": "Egg, cheese and turkey bacon on an English muffin",
+     "halal": false,
+     "photo": "",
+     "others": []
+    },
+    "thu": {
+     "special": "French toast",
+     "desc": "Bacon, fresh fruit",
+     "halal": false,
+     "photo": "",
+     "others": []
+    },
+    "fri": {
+     "special": "Breakfast burrito",
+     "desc": "Eggs, peppers, cheese, salsa",
+     "halal": false,
+     "photo": "",
+     "others": []
+    }
+   },
+   "daily": [
+    {
+     "name": "Oatmeal bar",
+     "desc": "brown sugar, raisins, berries",
+     "halal": false,
+     "photo": ""
+    },
+    {
+     "name": "Yogurt parfait",
+     "desc": "granola and fruit",
+     "halal": false,
+     "photo": ""
+    },
+    {
+     "name": "Fresh fruit cup",
+     "desc": "",
+     "halal": false,
+     "photo": ""
+    },
+    {
+     "name": "Toast and bagels",
+     "desc": "butter, jam, cream cheese",
+     "halal": false,
+     "photo": ""
+    },
+    {
+     "name": "Coffee and tea",
+     "desc": "freshly brewed",
+     "halal": false,
+     "photo": ""
+    }
+   ]
+  },
+  "lunch": {
+   "title": "Lunch",
+   "tagline": "Chef's pick for lunch",
+   "week": "Week 5",
+   "served": "",
+   "days": {
+    "mon": {
+     "special": "Chicken bacon ranch wrap",
+     "desc": "Grilled chicken, lettuce, bacon, crispy onion, ranch · poutine with gravy and cheese curds",
+     "halal": true,
+     "photo": "",
+     "others": []
+    },
+    "tue": {
+     "special": "Loaded Mexi fries",
+     "desc": "Fries, chili, cheese sauce, sour cream, diced tomato and onion, scallions",
+     "halal": true,
+     "photo": "",
+     "others": []
+    },
+    "wed": {
+     "special": "Chicken BLT",
+     "desc": "Seasoned chicken breast, bacon, lettuce and cheese on a bun · fries",
+     "halal": false,
+     "photo": "",
+     "others": []
+    },
+    "thu": {
+     "special": "Chicken shawarma",
+     "desc": "Pita, hummus, pickled turnip, diced cucumber · fries",
+     "halal": true,
+     "photo": "",
+     "others": []
+    },
+    "fri": {
+     "special": "Burgers",
+     "desc": "All-beef burger, lettuce, tomato, cheese · fries",
+     "halal": true,
+     "photo": "",
+     "others": []
+    }
+   },
+   "daily": [
+    {
+     "name": "Soup of the day",
+     "desc": "",
+     "halal": false,
+     "photo": ""
+    },
+    {
+     "name": "Salad bar",
+     "desc": "build your own",
+     "halal": false,
+     "photo": ""
+    },
+    {
+     "name": "Deli sandwich",
+     "desc": "made to order",
+     "halal": false,
+     "photo": ""
+    },
+    {
+     "name": "Fresh fruit cup",
+     "desc": "",
+     "halal": false,
+     "photo": ""
+    },
+    {
+     "name": "Beverages",
+     "desc": "coffee, tea, juice",
+     "halal": false,
+     "photo": ""
+    }
+   ]
+  },
+  "dinner": {
+   "title": "Dinner",
+   "tagline": "Tonight's chef feature",
+   "week": "Week 5",
+   "served": "",
+   "days": {
+    "mon": {
+     "special": "Baked tortellini with stuffed chicken parm",
+     "desc": "Garlic bread, Caesar salad",
+     "halal": false,
+     "photo": "",
+     "others": []
+    },
+    "tue": {
+     "special": "Marinated pork loin",
+     "desc": "Scalloped potatoes, vegetables",
+     "halal": false,
+     "photo": "",
+     "others": [
+      {
+       "name": "Chicken scaloppini with sauce",
+       "desc": "Also today",
+       "halal": false,
+       "photo": ""
+      }
+     ]
+    },
+    "wed": {
+     "special": "Shepherd's pie",
+     "desc": "Mashed potatoes, gravy, vegetables, dinner roll",
+     "halal": true,
+     "photo": "",
+     "others": [
+      {
+       "name": "Tilapia",
+       "desc": "Also today",
+       "halal": true,
+       "photo": ""
+      }
+     ]
+    },
+    "thu": {
+     "special": "Apple rosemary spiced bone-in chicken breast",
+     "desc": "Minis, vegetables",
+     "halal": false,
+     "photo": "",
+     "others": [
+      {
+       "name": "Fried haddock",
+       "desc": "Also today",
+       "halal": true,
+       "photo": ""
+      }
+     ]
+    },
+    "fri": {
+     "special": "Chef's Choice",
+     "desc": "",
+     "halal": false,
+     "photo": "",
+     "others": []
+    }
+   },
+   "daily": [
+    {
+     "name": "Soup of the day",
+     "desc": "",
+     "halal": false,
+     "photo": ""
+    },
+    {
+     "name": "Salad bar",
+     "desc": "build your own",
+     "halal": false,
+     "photo": ""
+    },
+    {
+     "name": "Dessert of the day",
+     "desc": "",
+     "halal": false,
+     "photo": ""
+    },
+    {
+     "name": "Fresh fruit cup",
+     "desc": "",
+     "halal": false,
+     "photo": ""
+    },
+    {
+     "name": "Beverages",
+     "desc": "coffee, tea, juice",
+     "halal": false,
+     "photo": ""
+    }
+   ]
+  }
+ },
+ "updated": ""
+}

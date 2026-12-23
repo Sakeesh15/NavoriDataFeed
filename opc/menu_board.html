@@ -77,6 +77,8 @@
   .item .d{font-size:22px;color:var(--soft);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .item .h{flex:none;font-size:16px;font-weight:900;letter-spacing:.12em;color:var(--acc2);border:2px solid var(--acc);border-radius:999px;padding:4px 12px}
   .item .ev{position:absolute;right:22px;top:10px;font-size:14px;font-weight:800;letter-spacing:.12em;color:var(--soft);opacity:.8}
+  .item img.ph{width:96px;height:96px;flex:none;border-radius:50%;object-fit:cover;border:4px solid var(--acc);box-shadow:0 0 0 6px rgba(0,0,0,.25)}
+  #photo{position:absolute;left:66px;top:64px;width:248px;height:248px;border-radius:50%;object-fit:cover;display:none}
   .empty{color:var(--soft);font-size:28px;padding:30px;border:2px dashed rgba(255,255,255,.15);border-radius:22px;text-align:center}
 
   footer{position:absolute;left:0;right:0;bottom:0;height:90px;background:rgba(5,10,20,.75);border-top:2px solid var(--acc);overflow:hidden}
@@ -104,7 +106,7 @@
     <div class="badge"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z"/></svg><span id="badge">SPECIAL OF THE DAY</span></div>
     <div class="pday" id="pday"></div>
     <div class="tag" id="ptag"></div>
-    <svg id="plate" viewBox="0 0 380 380"></svg>
+    <div id="platewrap" style="position:absolute;right:28px;top:26px;width:380px;height:380px"><svg id="plate" viewBox="0 0 380 380" style="left:0;top:0;right:auto"></svg><img id="photo" alt=""></div>
     <div id="sparks"></div>
     <div id="pbody"><div id="pname"></div><div id="pdesc"></div><div class="chips" id="pchips"></div></div>
   </section>
@@ -148,67 +150,77 @@
   function smallIcon(kind){return `<svg viewBox="-200 -200 400 400"><circle r="188" fill="rgba(0,0,0,.25)" stroke="${ACC()}" stroke-width="10"/>${icon(kind,.78)}</svg>`;}
 
   const qs=new URLSearchParams(location.search);
-  const FEED=qs.get('feed')||'opc_menu.xml';
+  const FEED=qs.get('feed')||'menu_board.json';
   function mealNow(){const d=new Date(),m=d.getHours()*60+d.getMinutes();return m<630?'breakfast':m<900?'lunch':'dinner';}
-  const meal=(qs.get('meal')||mealNow()).toLowerCase();
+  let meal=(qs.get('meal')||mealNow()).toLowerCase(); let forceDay=(qs.get('day')||'').toLowerCase();
   document.body.className=meal;
 
   // background pattern in the meal colour
-  (function(){const kinds=Object.keys(M);let s='',i=0;
+  function drawPattern(){const kinds=Object.keys(M);let s='',i=0;
     for(let y=60;y<1500;y+=220)for(let x=(y/220%2)*130+60;x<2400;x+=260){s+=`<g transform="translate(${x},${y}) rotate(${(i*37)%60-30}) scale(.32)">${icon(kinds[i%kinds.length],1,'#fff')}</g>`;i++;}
-    document.getElementById('pattern').innerHTML=s;})();
+    document.getElementById('pattern').innerHTML=s;} drawPattern();
   // sparkles
   (function(){let s='';[[640,90,0],[880,170,.7],[600,330,1.4],[860,380,2.1],[730,40,1.1],[520,200,2.5]].forEach(([x,y,d])=>s+=`<div class="spark" style="left:${x}px;top:${y}px;animation-delay:${d}s"></div>`);document.getElementById('sparks').innerHTML=s;})();
 
-  const DAYS=["mon","tue","wed","thu","fri"], DAYN=["Monday","Tuesday","Wednesday","Thursday","Friday"];
+  var DAYS=["mon","tue","wed","thu","fri"]; const DAYN=["Monday","Tuesday","Wednesday","Thursday","Friday"];
   const DEF={breakfast:{promo:"Fresh off the griddle",daily:"Oatmeal bar — brown sugar, raisins, berries; Yogurt parfait — granola and fruit; Fresh fruit cup; Toast & bagels — butter, jam, cream cheese; Coffee & tea — freshly brewed"},
              lunch:{promo:"Chef's pick for lunch",daily:"Soup of the day; Salad bar — build your own; Deli sandwich — made to order"},
              dinner:{promo:"Tonight's chef feature",daily:"Soup of the day; Salad bar — build your own; Dessert of the day"}};
   let data=null;
+  // data model: {ticker:[], meals:{breakfast:{title,tagline,week,served,days:{mon:{special,desc,halal,photo,others:[{name,desc,halal,photo}]}},daily:[...]}}}
+  const isH=s=>/\(halal\)/i.test(s||''), clean=s=>(s||'').replace(/\s*\(halal\)/ig,'').trim();
+  function listX(s){ return (s||'').split(';').map(x=>x.trim()).filter(Boolean).map(x=>{ const p=x.split(/\s+[—–-]\s+/); return {name:clean(p[0]),desc:clean(p.slice(1).join(' — ')),halal:isH(x)}; }); }
+  function fromXml(txt){ const doc=new DOMParser().parseFromString(txt,'application/xml'); const out={ticker:[],meals:{}};
+    [...doc.querySelectorAll('item')].forEach(it=>{ const o={}; [...it.children].forEach(c=>o[c.tagName]=c.textContent.trim()); if(!o.meal) return;
+      const m={title:o.meal,tagline:o.promo||'',week:o.week||'',served:o.served||'',days:{},daily:listX(o.daily)};
+      DAYS.forEach(k=>{ const opts=(o[k+'_main']||'').split('/').map(x=>x.trim()).filter(Boolean);
+        m.days[k]={special:clean(opts[0]||''),desc:(o[k+'_sides']||'').replace(/;/g,' ·'),halal:isH(opts[0]),photo:'',
+          others:opts.slice(1).map(x=>({name:clean(x),desc:'Also today',halal:isH(x)})).concat(listX(o[k+'_others']))}; });
+      out.meals[o.meal.toLowerCase()]=m; }); return out; }
   async function load(){
-    try{const r=await fetch(FEED+(FEED.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store'}); if(!r.ok) throw 0;
-      const doc=new DOMParser().parseFromString(await r.text(),'application/xml'); const out={};
-      [...doc.querySelectorAll('item')].forEach(it=>{const o={};[...it.children].forEach(c=>o[c.tagName]=c.textContent.trim()); if(o.meal) out[o.meal.toLowerCase()]=o;});
-      if(Object.keys(out).length) data=out;
-    }catch(e){ if(!data) data={}; }
+    if(window.__previewing) return;
+    try{ const r=await fetch(FEED+(FEED.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store'}); if(!r.ok) throw 0; const t=await r.text();
+      data=/\.json(\?|$)/i.test(FEED)?JSON.parse(t):fromXml(t);
+    }catch(e){ try{ const r=await fetch('opc_menu.xml?t='+Date.now(),{cache:'no-store'}); if(r.ok&&!data) data=fromXml(await r.text()); }catch(e2){} if(!data) data={meals:{}}; }
     render();
   }
-  const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  // live preview from the HTML Menu Updater
+  addEventListener('message',e=>{ const m=e.data; if(!m||m.type!=='opc-menu-preview') return; window.__previewing=true; data=m.menu; if(m.meal&&m.meal!==meal){ meal=m.meal; document.body.className=meal; drawPattern(); } forceDay=m.day||forceDay; lastKey=''; render(); });
+  const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const isHalal=s=>/\(halal\)/i.test(s||''); const strip=s=>(s||'').replace(/\s*\(halal\)/ig,'').trim();
   function parseList(s){ return (s||'').split(';').map(x=>x.trim()).filter(Boolean).map(x=>{ const p=x.split(/\s+[—–-]\s+/); return {name:strip(p[0]),desc:strip(p.slice(1).join(' — ')),halal:isHalal(x)}; }); }
   function fitText(el,max,min,maxH){let s=max;el.style.fontSize=s+'px';while(el.scrollHeight>maxH&&s>min){s-=2;el.style.fontSize=s+'px';}}
 
   let lastKey='';
+  const photoSrc=p=>!p?'':/^(https?:|data:|blob:)/.test(p)?p:'html_photos/'+p;
   function render(){
-    const d=(data&&data[meal])||{meal:meal[0].toUpperCase()+meal.slice(1)};
-    const wd=new Date().getDay(); const ti=(wd>=1&&wd<=5)?wd-1:0; const weekend=!(wd>=1&&wd<=5);
-    const key=JSON.stringify(d)+ti+weekend; if(key===lastKey) return; lastKey=key;
-    const def=DEF[meal]||DEF.lunch;
-    document.getElementById('title').textContent=d.meal||meal;
+    const d=(data&&data.meals&&data.meals[meal])||{title:meal[0].toUpperCase()+meal.slice(1),days:{},daily:[]};
+    const wd=new Date().getDay(); let ti=(wd>=1&&wd<=5)?wd-1:0; let weekend=!(wd>=1&&wd<=5);
+    if(DAYS.includes(forceDay)){ ti=DAYS.indexOf(forceDay); weekend=false; }
+    const key=JSON.stringify([d,data&&data.ticker])+ti+weekend; if(key===lastKey) return; lastKey=key;
+    const def=DEF[meal]||DEF.lunch; const day=(d.days||{})[DAYS[ti]]||{};
+    document.getElementById('title').textContent=d.title||meal;
     document.getElementById('mealicon').innerHTML=icon(meal==='breakfast'?'cup':meal==='dinner'?'cloche':'cutlery',.9);
     document.getElementById('wk').textContent=(d.week||'').toUpperCase();
-
-    const main=d[DAYS[ti]+'_main']||'';
-    const opts=main.split('/').map(s=>s.trim()).filter(Boolean);
-    const special=opts[0]||'';
+    const special=day.special||'';
     document.getElementById('badge').textContent=weekend?'COMING MONDAY':'SPECIAL OF THE DAY';
     document.getElementById('pday').textContent=DAYN[ti].toUpperCase();
-    document.getElementById('ptag').textContent=d.promo||def.promo;
-    const pn=document.getElementById('pname'); pn.textContent=strip(special)||'Ask about today\'s special'; fitText(pn,84,48,240);
-    const pd=document.getElementById('pdesc'); pd.textContent=(d[DAYS[ti]+'_sides']||'').replace(/;/g,' ·'); fitText(pd,32,22,135);
-    document.getElementById('pchips').innerHTML=(isHalal(special)?'<span class="chip solid">HALAL</span>':'')+(d.served?`<span class="chip">SERVED ${esc(d.served)}</span>`:'');
+    document.getElementById('ptag').textContent=d.tagline||def.promo;
+    const pn=document.getElementById('pname'); pn.textContent=special||'Ask about today\'s special'; fitText(pn,84,48,240);
+    const pd=document.getElementById('pdesc'); pd.textContent=day.desc||''; fitText(pd,32,22,135);
+    document.getElementById('pchips').innerHTML=(day.halal?'<span class="chip solid">HALAL</span>':'')+(d.served?`<span class="chip">SERVED ${esc(d.served)}</span>`:'');
+    const ph=document.getElementById('photo'), src=photoSrc(day.photo);
     document.getElementById('plate').innerHTML=
       `<g class="ring"><circle cx="190" cy="190" r="178" fill="none" stroke="${ACC()}" stroke-width="3" stroke-dasharray="6 12"/></g>
-       <circle cx="190" cy="190" r="152" fill="rgba(0,0,0,.22)" stroke="${ACC()}" stroke-width="5"/>
-       <circle cx="190" cy="190" r="122" fill="none" stroke="${ACC()}" stroke-opacity=".35" stroke-width="2"/>
+       <circle cx="190" cy="190" r="152" fill="rgba(0,0,0,.22)" stroke="${ACC()}" stroke-width="5"/>`+
+      (src?'':`<circle cx="190" cy="190" r="122" fill="none" stroke="${ACC()}" stroke-opacity=".35" stroke-width="2"/>
        <g class="dish"><g transform="translate(190,200) scale(.68)">${icon(pick(special))}</g></g>
-       <g class="steam" transform="translate(190,26)"><path d="M-34 44C-50 22 -16 6 -34 -16"/><path d="M0 44C-16 22 16 6 0 -16"/><path d="M34 44C18 22 50 6 34 -16"/></g>`;
+       <g class="steam" transform="translate(190,26)"><path d="M-34 44C-50 22 -16 6 -34 -16"/><path d="M0 44C-16 22 16 6 0 -16"/><path d="M34 44C18 22 50 6 34 -16"/></g>`);
+    if(src){ ph.src=src; ph.style.display='block'; ph.style.left='40px'; ph.style.top='40px'; ph.style.width=ph.style.height='300px'; } else { ph.removeAttribute('src'); ph.style.display='none'; }
 
-    // other dishes: second choices of the day, the day's extras, then every-day items
     const items=[];
-    opts.slice(1).forEach(o=>items.push({name:strip(o),desc:'Also today',halal:isHalal(o),kind:'today'}));
-    parseList(d[DAYS[ti]+'_others']).forEach(x=>items.push(Object.assign(x,{kind:'today'})));
-    parseList(d.daily!==undefined&&d.daily!==''?d.daily:def.daily).forEach(x=>items.push(Object.assign(x,{kind:'daily'})));
+    (day.others||[]).forEach(x=>x&&x.name&&items.push(Object.assign({},x,{kind:'today'})));
+    (d.daily&&d.daily.length?d.daily:listX(def.daily)).forEach(x=>x&&x.name&&items.push(Object.assign({},x,{kind:'daily'})));
     const list=items.slice(0,5);
     const box=document.getElementById('others'); box.querySelectorAll('.item,.empty').forEach(n=>n.remove());
     document.getElementById('oh').textContent=weekend?'ALSO ON THE MENU':'ALSO ON THE MENU TODAY';
@@ -216,10 +228,11 @@
     const cycle=(list.length*1.8).toFixed(1)+'s';
     list.forEach((it,i)=>{ const el=document.createElement('div'); el.className='item';
       el.style.animationDelay=(0.2+i*0.14)+'s'; el.style.setProperty('--cycle',cycle); el.style.setProperty('--d',(1.2+i*1.8)+'s');
-      el.innerHTML=`${smallIcon(pick(it.name))}<div class="t"><div class="n">${esc(it.name)}</div>${it.desc?`<div class="d">${esc(it.desc)}</div>`:''}</div>${it.halal?'<div class="h">HALAL</div>':''}${it.kind==='daily'?'<div class="ev">EVERY DAY</div>':''}`;
+      const pic=it.photo?`<img class="ph" src="${esc(photoSrc(it.photo))}" alt="">`:smallIcon(pick(it.name));
+      el.innerHTML=`${pic}<div class="t"><div class="n">${esc(it.name)}</div>${it.desc?`<div class="d">${esc(it.desc)}</div>`:''}</div>${it.halal?'<div class="h">HALAL</div>':''}${it.kind==='daily'?'<div class="ev">EVERY DAY</div>':''}`;
       box.appendChild(el); });
 
-    const msgs=["Halal options are marked","Menu subject to change","Enjoy your meal"]; if(d.served) msgs.unshift("Served "+d.served);
+    const msgs=(data&&data.ticker&&data.ticker.length)?data.ticker.slice():["Halal options are marked","Menu subject to change","Enjoy your meal"]; if(d.served) msgs.unshift("Served "+d.served);
     const t=msgs.map(x=>`<span><i>✦</i>&nbsp;&nbsp;${esc(x)}</span>`).join(''); document.getElementById('tick').innerHTML=t+t;
   }
   function clock(){const n=new Date();document.getElementById('clock').textContent=n.toLocaleTimeString([], {hour:'numeric',minute:'2-digit'});
