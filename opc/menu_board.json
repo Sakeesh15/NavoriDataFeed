@@ -101,8 +101,8 @@
      "others": []
     },
     "wed": {
-     "special": "Chicken BLT",
-     "desc": "Seasoned chicken breast, bacon, lettuce and cheese on a bun · fries",
+     "special": "Protein King Burger",
+     "desc": "Seasoned Beef Patty, bacon, lettuce and cheese on a bun · fries",
      "halal": false,
      "photo": "lunch_chicken-blt_my0bnzd3.jpg",
      "others": []
@@ -252,5 +252,5 @@
    ]
   }
  },
- "updated": "2026-12-23 16:22"
+ "updated": "2026-12-23 18:28"
 }
