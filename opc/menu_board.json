@@ -104,7 +104,7 @@
      "special": "Chicken BLT",
      "desc": "Seasoned chicken breast, bacon, lettuce and cheese on a bun · fries",
      "halal": false,
-     "photo": "lunch_chicken-blt_my0b1vig.jpg",
+     "photo": "",
      "others": []
     },
     "thu": {
@@ -252,5 +252,5 @@
    ]
   }
  },
- "updated": "2026-12-23 15:46"
+ "updated": "2026-12-23 15:47"
 }
